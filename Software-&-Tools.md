@@ -1,4 +1,24 @@
 # Data production & quality 📊
+## Validators 
+
+| Tool Name | Description | Profile | URL |
+|-----------|-------------|---------|-----|
+|BODS|Validator of TransXChange and SIRI-VM| |https://github.com/department-for-transport-BODS/bods|
+
+
+# Mapping & Conversion 🛠️
+## Conversion and connectors to SIRI software and between other formats
+
+| Tool Name | Description | Profile | URL |
+|-----------|-------------|---------|-----|
+| Anshar | Java based tool to connect, validate and redistribute SIRI. (Act as a national aggreagation hub for all SIRI feeds in Norway) | Norwegian | https://github.com/entur/anshar |
+| OneBusAway SIRI | libraries and tools for working with real-time public transit data in the SIRI format |  |https://github.com/OneBusAway/onebusaway-siri  |
+| Irys| A set of tools to connect and redistribute SIRI |  | https://github.com/afimb/irys  |
+
+## Canonical mapping
+
+In the framework of the CEN work for the extension, a canonical mapping was made between NeTEx Part 5 /SIRI and GBFS. It is available [here](https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf).
+
 ## Formatting of code
 ### Xmllint
 [Xmllint](https://github.com/SIRI-CEN/SIRI/wiki/Formatting-of-Code#xmllint) is a tool that helps harmonize XML, XSD, and WSDL files before integrating them into your project. To achieve this, you can use the following shell script:
@@ -35,23 +55,17 @@ You can execute the script with `bash xmllint-check.sh`. If you're on a Windows 
 
 The formatting with Xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/TuThoThai/SIRI/tree/master/.travis) subfolder.
 
+## XML editors
 
-## Validators 
+An **XML Editor** is a software tool that reads and validates XML data files, providing a Graphical User Interface (GUI) to visualize and edit XML schemas and documents.
 
-| Tool Name | Description | Profile | URL |
-|-----------|-------------|---------|-----|
-|BODS|Validator of TransXChange and SIRI-VM| |https://github.com/department-for-transport-BODS/bods|
+These tools serve two main purposes:
 
+- **Schema Definition**: They allow the definition of W3C schemas and Data Type Definitions (DTDs) to specify XML data structures for specific problem domains, such as public transport. W3C schema files typically end in _.xsd_, for example, _netex_publication.xsd_.
 
-# Mapping & Conversion 🛠️
-## Conversion and connectors to SIRI software and between other formats
+- **Document Validation**: They help create and validate XML documents according to a given XML schema. XML instance document filenames usually end in _.xml_, like _myStops.xml_.
 
-| Tool Name | Description | Profile | URL |
-|-----------|-------------|---------|-----|
-| Anshar | Java based tool to connect, validate and redistribute SIRI. (Act as a national aggreagation hub for all SIRI feeds in Norway) | Norwegian | https://github.com/entur/anshar |
-| OneBusAway SIRI | A set of tools to connect to and convert SIRI. |  |https://github.com/OneBusAway/onebusaway-siri  |
-| Irys| A set of tools to connect and redistribute SIRI |  | https://github.com/afimb/irys  |
+XML editors are especially valuable when working with large data models like NeTEx, which require careful modularization for flexibility and maximum reuse. To effectively manage such schemas, a set of documents often needs to be assembled and interpreted as a whole. We strongly recommend using an XML editor to browse or work with XML schemas.
 
-## Canonical mapping
-
-In the framework of the CEN work for the extension, a canonical mapping was made between NeTEx Part 5 /SIRI and GBFS. It is available [here](https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf).
+## Some XML Editors
+Numerous XML editors are available, including commercial products like **XmlSpy** and **Oxygen**, as well as open-source options. You can find a comparison of XML editors at [Comparison_of_XML_editors](https://en.wikipedia.org/wiki/Comparison_of_XML_editors).
