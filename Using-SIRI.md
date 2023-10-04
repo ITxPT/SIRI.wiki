@@ -1,0 +1,33 @@
+# How to use example files
+
+# SIRI National and EU minimum profiles inventory
+
+## SIRI national profile 
+
+| Profile Name | Availability |EU Minimum SIRI profile compatible | Documentation |
+|--------------|--------------|-----------------------------------|---------------|
+|Nordic (Norway, Sweden, Finland, Denmark)| Specified and in use | ✅| [Nordic SIRI profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/637370420/Nordic+SIRI+Profile)|
+|UK (GB)| Specified and in use |✅| |
+| France | In use in numerous cities and regions |✅| |
+|Netherlands| Specified but not yet in operation|✅| |
+
+## Data categories 
+## Data categories 
+
+| Level of service (LOS)   | Static data                |
+|--------------------------|----------------------------|
+| **`LOS 1`**              | **`Dynamic travel and traffic data - Level of service 1`** |
+| <a id="los-1-1">LOS 1-1</a> | Disruptions (all modes) |
+| <a id="los-1-2">LOS 1-2</a> | Real-time status information — delays, cancellations, guaranteed connections monitoring (all modes) |
+| <a id="los-1-3">LOS 1-3</a> | Status of access node features (including dynamic platform information, operational lifts/escalators, closed entrances and exit locations — all scheduled modes)|
+| **`LOS 2`**              | **`Dynamic travel and traffic data - Level of service 2`** |
+| <a id="los-2-1">LOS 2-1</a> | Estimated departure and arrival times of services|
+| <a id="los-2-2">LOS 2-2</a> | Current road link travel times |
+| <a id="los-2-3">LOS 2-3</a> | Cycling network closures/diversions |
+| <a id="los-2-4">LOS 2-4</a> | Availability of publicly accessible charging stations for electric vehicles and refuelling points for CNG/LNG, hydrogen, petrol and diesel powered vehicles |
+| <a id="los-2-5">LOS 2-5</a> | Car-sharing availability, bike sharing availability |
+| <a id="los-2-6">LOS 2-6</a> | Car parking spaces available (on and off-street), parking tariffs, road toll tariffs|
+| **`LOS 3`**              | **`Dynamic travel and traffic data - Level of service 3`** |
+
+
+## Dynamic travel and traffic data - Level of service 1 (LOS 1)
