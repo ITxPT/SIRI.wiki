@@ -48,9 +48,9 @@ The formatting with Xmllint as shown above doesn't need to be done by the contri
 
 | Tool Name | Description | Profile | URL |
 |-----------|-------------|---------|-----|
-| aNSHAR | Java based tool to connect, validate and redistribute SIRI. (Act as a national aggreagation hub for all SIRI feeds in Norway) | Norwegian | https://github.com/entur/anshar |
+| Anshar | Java based tool to connect, validate and redistribute SIRI. (Act as a national aggreagation hub for all SIRI feeds in Norway) | Norwegian | https://github.com/entur/anshar |
 | OneBusAway SIRI | A set of tools to connect to and convert SIRI. |  |https://github.com/OneBusAway/onebusaway-siri  |
-| iRYS| A set of tools to connect and redistribute SIRI |  | https://github.com/afimb/irys  |
+| Irys| A set of tools to connect and redistribute SIRI |  | https://github.com/afimb/irys  |
 
 ## Canonical mapping
 
