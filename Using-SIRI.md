@@ -31,3 +31,25 @@
 
 
 ## Dynamic travel and traffic data - Level of service 1 (LOS 1)
+
+| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+|-------------------|----|----|--------------------------|----|
+|[LOS 1-1](#los-1-1)|✅ |✅  |        ✅               | ✅ |    
+|[LOS 1-2](#los-1-2)|✅ |✅  |        ✅               | ✅ | 
+|[LOS 1-3](#los-1-3)|✅ |✅  |        ✅               |    |
+
+## Dynamic travel and traffic data - Level of service 2 (LOS 2)
+
+| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+|-------------------|----|----|--------------------------|----|
+|[LOS 2-1](#los-2-1)|✅ |✅  |        ✅               | ✅ |    
+|[LOS 2-2](#los-2-2)|   |   |        ✅                 |     | 
+|[LOS 2-3](#los-2-3)|   |  |                      |    |
+|[LOS 2-4](#los-2-4)|   |  |                      |    |
+|[LOS 2-5](#los-2-3)|✅ |  |        ✅               |    |
+|[LOS 2-6](#los-2-4)|✅ |  |        ✅               |    |
+
+## Dynamic travel and traffic data - Level of service 3 (LOS 3)
+
+| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+|-------------------|----|----|--------------------------|----|
