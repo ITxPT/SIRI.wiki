@@ -1,9 +1,39 @@
 # Data production & quality 📊
-## Editing /Management & visualization tools
+## Formatting of code
+### Xmllint
+[Xmllint](https://github.com/SIRI-CEN/SIRI/wiki/Formatting-of-Code#xmllint) is a tool that helps harmonize XML, XSD, and WSDL files before integrating them into your project. To achieve this, you can use the following shell script:
 
-|Name | Description | Links
--- | -- | --
-Xmllint | To harmonize the XML, XSD, and WSDL files, xmllint should be used before integration. It formats XML files to make them more readable and consistent. | - [Usage](http://xmlsoft.org/xmllint.html) - [Download](http://xmlsoft.org/downloads.html) - [Installation Guide](https://stackoverflow.com/questions/19546854/installing-xmllint)|
+```bash
+#!/bin/bash
+/usr/bin/find . -name "*.xsd" -type f | while read i; do
+  XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"
+  mv "$i.pretty" "$i"
+done
+
+/usr/bin/find . -name "*.xml" -type f | while read i; do
+  XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"
+  mv "$i.pretty" "$i"
+done
+
+/usr/bin/find . -name "*.wsdl" -type f | while read i; do
+  XMLLINT_INDENT=" " xmllint --pretty 1 "$i" > "$i.pretty"
+  mv "$i.pretty" "$i"
+done
+
+echo "Finished formatting"
+```
+You can execute the script with `bash xmllint-check.sh`. If you're on a Windows machine, you can use it via Cygwin (see [installation instructions](https://cygwin.com/install.html)).
+
+#### Resources
+
+- [Xmllint Usage](http://xmlsoft.org/xmllint.html)
+- [Xmllint Download](http://xmlsoft.org/downloads.html)
+- [Xmllint Installation](https://stackoverflow.com/questions/19546854/installing-xmllint)
+- [Install Cygwin for Bash on Windows](https://cygwin.com/install.html)
+
+### TravisCI
+
+The formatting with Xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/SIRI-CEN/SIRI/tree/integration/.travis) subfolder.
 
 
 ## Validators 
