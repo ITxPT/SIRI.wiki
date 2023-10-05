@@ -1,5 +1,24 @@
 # How to use example files
 
+|Name| Description| link to example file|
+|----|------------|---------------------|
+| siri_exa_framework |                       |         |
+|siri_exm_CM       |                       |         |
+|siri_exm_CT       |                       |         |
+|siri_exm_ET       |                       |         |
+|siri_exm_FM       |                       |         |
+|siri_exm_GM       |                       |         |
+|siri_exm_PT       |                       |         |
+|siri_exm_SM       |                       |         |
+|siri_exm_ST       |                       |         |
+|siri_exm_SX       |                       |         |
+|siri_exm_VM       |                       |         |
+|siri_exu_capability |                       |         |
+|siri_exu_discovery  |                       |         |
+
+
+
+
 # SIRI National and EU minimum profiles inventory
 
 ## SIRI national profile 
