@@ -17,9 +17,9 @@ The header contains a mandatory `ResponseTimestamp` element
 **corresponds to the description of the object itself independently of any and other headers**
 
 
-# Packages
+# SIRI Schema Overview 
 
-Siri uses a modular package structure, with a separate sub-schema for each main service. 
+The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
 
 # Namespaces
 
