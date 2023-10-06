@@ -13,15 +13,15 @@
 |Name| Description| link to example file|
 |----|------------|---------------------|
 | siri_exa_framework |                       |         |
-|siri_exm_CM       | Explains how to use the connection monitoring service                      |         |
-|siri_exm_CT       | Explains how to use the connection timetable service                        |         |
+|siri_exm_CM       | Updates connection management during operation                      |         |
+|siri_exm_CT       | Allows the exchange of the planned connections of public transport services at a stop                     |         |
 |siri_exm_ET       | Sends real-time information on timetable, including changes based on the production service and on actual running conditions.                        |         |
-|siri_exm_FM       | Explains how to use the facility monitoring service                      |         |
-|siri_exm_GM       | Explains how to use the general message service                      |         |
+|siri_exm_FM       | Allows the exchange of the real-time status of facilities at a stop such as lifts, escalators, etc.     |         |
+|siri_exm_GM       | Allows the exchange of the simple messages relating to public transport services        |         |
 |siri_exm_PT       | Sends daily information on the operational timetable and associated vehicle running information.                       |         |
 |siri_exm_SM       | Sends real-time arrival & departure information relating to a specific stop.                      |         |
 |siri_exm_ST       | Provide a stop-centric view of timetabled vehicle arrivals and departures at a designated stop.                      |         |
-|siri_exm_SX       | Explains how to use the situation exchange service                      |         |
+|siri_exm_SX       | Provides comprehensive description of an event                |         |
 |siri_exm_VM       | The VehicleMonitoring returns the position of a VEHICLE or group of VEHICLEs  | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_VM)        |
 |siri_exu_capability |                       |         |
 |siri_exu_discovery  |                       |         |
