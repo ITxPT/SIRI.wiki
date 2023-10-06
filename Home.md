@@ -21,3 +21,5 @@ As a developer, you work with and use data in the SIRI format, which helps with 
 SIRI and NeTEx are often used together in the public transport domain. NeTEx provides the static, scheduled information, while SIRI supplements it with real-time updates. Together, they offer a comprehensive system that covers both planned and real-time aspects of public transportation 
 
 They are both based on [Transmodel](https://www.transmodel-cen.eu/), making them fully consistant with each other. For example, the **`lines`** and the **`stops`** in NeTEx are exactly the same as in SIRI.
+
+# Upcoming work
