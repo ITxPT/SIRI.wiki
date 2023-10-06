@@ -59,3 +59,6 @@ Here's an example of a `ServiceDelivery` element with a header and a payload
 # SIRI Schema Overview 
 
 The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
+
+## Referencing the SIRI Schema in the XML Documents
+For an XML document to be SIRI-conformant, it must include a [reference](https://github.com/TuThoThai/SIRI/wiki/Structure-&-Compatibility#referencing-siri-schema-in-siri-xml-documents) to the root schema file (usually siri.xsd).
