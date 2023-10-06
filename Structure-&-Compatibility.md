@@ -72,3 +72,26 @@ For each SIRI-XML release the top level directory contains:
         \schema\1.00\.travis\xmllint-check.sh
 ```
 
+## Referencing SIRI Schema in the SIRI XML documents
+
+An SIRI XML document contains data marked up with XML tags that conform to a given version of the SIRI schema.
+
+The schema to use to validate the document is given by the xsi:schemaLocation attribute in the document header. For example, siri.xsd in the following excerpt.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (C) Copyright 2005-2012 CEN SIRI -->
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
+ <ServiceDelivery>
+  <!--=======HEADER================================================== -->
+  <ResponseTimestamp>2004-12-17T09:30:46-05:00</ResponseTimestamp>
+  <ProducerRef>KUBRICK</ProducerRef>
+  <Status>true</Status>
+  <MoreData>false</MoreData>
+  <!--=======PAYLOAD============================================== -->
+  <ConnectionMonitoringFeederDelivery version="2.0">
+  :::: contents
+  </ConnectionMonitoringFeederDelivery>
+ </ServiceDelivery>
+</Siri>
+```
