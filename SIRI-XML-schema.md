@@ -1,3 +1,21 @@
+# SIRI XML Document Structure 
+Siri XML document have a root <Siri> element that indicates the schema and version to which the document conforms.
+
+```xml
+<Siri xmlns="......" xmlns:xsi="......" version="..." xsi:schemaLocation="....">
+```
+
+## Structure of the xxxDelivery element
+The **`xxxDelivery`** element consists of two sections:
+
+### 1. Header
+
+The header contains a mandatory `ResponseTimestamp` element
+
+### 2. Payload
+**corresponds to the description of the object itself independently of any and other headers**
+
+
 # Packages
 
 Siri uses a modular package structure, with a separate sub-schema for each main service. 
