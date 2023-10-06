@@ -1,6 +1,6 @@
 # SIRI XML Document Structure 
 
-Siri XML document have a root <Siri> element that indicates the schema and version to which the document conforms.
+Siri XML document have a root `Siri` element that indicates the schema and version to which the document conforms.
 
 
 A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
@@ -59,10 +59,3 @@ Here's an example of a `ServiceDelivery` element with a header and a payload
 # SIRI Schema Overview 
 
 The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
-# Namespaces
-
-To overcome earlier  tool limitations, the original 1.0 SIRI schema used a single  chameleon namespace for all include packages .
-
-Subsequent version of the schema (1.2a, 1.3..) use an explicit  namespace for each siri package and respect the namespaces of other packages eg ifopt." . 
-
-Users are recommended to use a  version of SIRI with the explicit namespaces as this now works better with tools.
