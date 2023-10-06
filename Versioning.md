@@ -2,7 +2,7 @@
 
 SIRI  uses a systematic [versioning scheme](https://semver.org/). This aims to mark any change to the schema with an explicit version
 
-The version 2.0 schema can be found at
+The version 2.0 schema can be found at:
 
 https://github.com/TuThoThai/SIRI/tree/master/xsd
 
