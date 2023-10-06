@@ -73,7 +73,7 @@ For each SIRI-XML release the top level directory contains:
         \schema\1.00\.travis\xmllint-check.sh
 ```
 
-## Referencing SIRI Schema in the SIRI XML documents
+## Referencing the SIRI Schema in the XML Documents
 
 An SIRI XML document contains data marked up with XML tags that conform to a given version of the SIRI schema.
 
