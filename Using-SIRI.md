@@ -22,7 +22,7 @@
 |siri_exm_SM       | Explains how to use the stop monitoring service                      |         |
 |siri_exm_ST       | Explains how to use the stop timetable service                      |         |
 |siri_exm_SX       | Explains how to use the situation exchange service                      |         |
-|siri_exm_VM       | Explains how to use the Vehicle Monitoring service                      |         |
+|siri_exm_VM       | The VehicleMonitoring returns the position of a VEHICLE or group of VEHICLEs                      |         |
 |siri_exu_capability |                       |         |
 |siri_exu_discovery  |                       |         |
 
