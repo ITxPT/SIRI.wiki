@@ -17,7 +17,7 @@ A modular schema design offers several advantages within the context of SIRI:
 For each SIRI-XML release the top level directory contains:
 ```
 \schema\1.00\ReadMe.md  
-\schema\1.00\Releases-notes    
+\schema\1.00\Releases-notes [List of changes]   
 \schema\1.00\Siri-spp    [Altova XmlSpy PROJECT]
 \schema\1.00\Siri-xpr    [Oxygen PROJECT]
 \schema\1.00\.travis.yml 
