@@ -20,7 +20,7 @@ For each SIRI-XML release the top level directory contains:
 \schema\1.00\Siri-spp    [Altova XmlSpy PROJECT]
 \schema\1.00\Siri-xpr    [Oxygen PROJECT]
 \schema\1.00\.travis.yml 
-\schema\1.00\xsd                [XML schemas]
+\schema\1.00\xsd                [XSD schemas]
 
 	\schema\1.00\xsd\siri.xsd
 	\schema\1.00\xsd\siriSg.xsd
@@ -67,7 +67,7 @@ For each SIRI-XML release the top level directory contains:
         \schema\1.00\examples\siri_exu_capability\...
         \schema\1.00\examples\siri_exu_discovery\...   
        
-\schema\1.00\.travis\... 
+\schema\1.00\.travis\... [xmllint-check script]
         \schema\1.00\.travis\travis-ci_git-commit.sh
         \schema\1.00\.travis\xmllint-check.sh
 ```
