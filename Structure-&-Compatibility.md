@@ -76,7 +76,7 @@ For each SIRI-XML release the top level directory contains:
 
 An SIRI XML document contains data marked up with XML tags that conform to a given version of the SIRI schema.
 
-The schema to use to validate the document is given by the xsi:schemaLocation attribute in the document header. For example, siri.xsd in the following excerpt.
+The schema to use to validate the document is given by the **`xsi:schemaLocation`** attribute in the document header. For example, **`siri.xsd`** in the following excerpt.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
