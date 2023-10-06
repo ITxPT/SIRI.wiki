@@ -1,5 +1,15 @@
 # How to use example files
 
+**Request/Response & Subscribe/Publish Protocol**
+
+- SIRI supports a synchronous request/response protocol and an asynchronous subscribe/publish protocol.
+- Data exchange involves a request message from a client consumer and a corresponding response message from a producer server.
+- Clients can subscribe to information by sending a message with request details and sensitivity criteria to filter messages.
+   - The producer server maintains subscriptions and sends messages to consumers when criteria are met.
+
+
+**In the following files, you will find examples of services for each type of protocol**
+
 |Name| Description| link to example file|
 |----|------------|---------------------|
 | siri_exa_framework |                       |         |
