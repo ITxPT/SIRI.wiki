@@ -1,8 +1,5 @@
 # SIRI XML Document Structure 
 
-Siri XML document have a root `Siri` element that indicates the schema and version to which the document conforms.
-
-
 A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
 
 Here is an example
