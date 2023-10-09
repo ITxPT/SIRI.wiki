@@ -61,15 +61,15 @@ The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a n
 
 For an XML document to be SIRI-conformant, it must include a [reference](https://github.com/TuThoThai/SIRI/wiki/Structure-&-Compatibility#referencing-the-siri-schema-in-the-xml-documents) to the root schema file (usually siri.xsd).
 
-# XML Document Validation with NeTEx
+# XML Document Validation with SIRI
 
 XML document validation is the process of verifying a given XML document against its schema to ensure its correctness. For a document to be considered correct:
 
 | Validation Requirement                                           | Status   |
 |-----------------------------------------------------------------|---------------------|
 | It must be [well-formed XML](#Well-Formed-XML), adhering to the basic rules of XML syntax.                  | ✅                 |
-| It must conform to the [NeTEx XML Schema](#NeTEx-Schema-Overview), following the specific structure and data types defined in the schema. | ✅                 |
-| It must also satisfy any referential [integrity constraints](#Ensuring-Integrity-in-NeTEx-XML-Schema) imposed by the NeTEx schema.   | ✅                 |
+| It must conform to the SIRI XML Schema, following the specific structure and data types defined in the schema. | ✅                 |
+| It must also satisfy any referential integrity constraints imposed by the SIRI schema.   | ✅                 |
 
 
 Validation is typically performed using [automated tools](https://github.com/TuThoThai/SIRI/wiki/Software-&-tools).
