@@ -22,7 +22,7 @@ The Leader is (indirectly) defined in the SIRI specification [R6] by the followi
 | Status    | a)CapabilityNotSupportedError |  -1:1  | + Error | Error: Capability not supported |
 | Status    | b)AccessNotAllowedError |  -1:1  | + Error | Error: Requestor is not authorised to the service or data requested |
 | Status    | c)NoInfoForTopicError |  -1:1  | + Error | Error: Valid request was made but service does not hold any data for the requested topic expression |
-| Status    | d)Allowed- ResourceUsageExceededError |  -1:1  | + Error | Error: Valid request was made but request would exceed the permitted resource usage of the client |
+| Status    | d)AllowedResourceUsageExceededError |  -1:1  | + Error | Error: Valid request was made but request would exceed the permitted resource usage of the client |
 | Status    | e)OtherError |  -1:1  | + Error | Error other than a well-defined category. |
 | Status    | Description|  0:1  |➡️ ErrorDescription | Description of Error |
 | Status    | ValidUntil |  0:1  | xsd:dateTime  | End of data horizon of the data producer |
