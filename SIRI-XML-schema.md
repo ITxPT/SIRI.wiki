@@ -66,7 +66,7 @@ For example:
 
 #### Example 
 
-Here is an XML example of `ProductionTimetableRequest` element with the architecture mentioned above
+Here is an XML example of [`ProductionTimetableRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -103,7 +103,7 @@ Here is an XML example of `ProductionTimetableRequest` element with the architec
 
 #### Example
 
-Here is an XML example of `ProductionTimetableSubscriptionRequest` with the architecture mentioned above
+Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
  <SubscriptionRequest>
