@@ -55,8 +55,8 @@ For example:
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
 |Attribute | ***Version***         |   1:1        | VersionString |Service `ProductionTimetable` version|
 |Endpoint properties       | ***RequestTimestamp*** | 1:1|xsd:dateTime | Request emission date |
-|Endpoint properties       |***MessageIdentifier*** | 0:1  1:1 | MessageQualifier| Message identification number |
-|Line Topic   | ***ValidityPeriod***| 0:1  1:1 | ClosedDateRangeStructure | Period for which you want the timetable information|
+|Endpoint properties       |***MessageIdentifier*** | 0:1  | MessageQualifier| Message identification number |
+|Line Topic   | ***ValidityPeriod***| 0:1 | ClosedDateRangeStructure | Period for which you want the timetable information|
 |Line Topic       |***Start***| 1:1 | xsd:dateTime| Period start date and time |
 |Line Topic  |***End***| 1:1 | xsd:dateTime | Period end date and time  |
 |Line Topic | ***TimetableVersionRef*** | 0:1 | xsd:string | Known version of the theoretical reference system: only deviations from this will be transmitted  |
