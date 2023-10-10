@@ -2,7 +2,7 @@
 
 The description of SIRI services refers to a LEADER structure.
 
-LEADER | ::: | 1:1 | xxxDelivery | voir xxxDelivery.
+LEADER | | 1:1 | xxxDelivery | voir xxxDelivery.
 -- | -- | -- | -- | --
 
 The Leader is (indirectly) defined in the SIRI specification [R6] by the following attributes
