@@ -18,7 +18,7 @@
 |siri_exm_ET       | Sends real-time information on timetable, including changes based on the production service and on actual running conditions.                        | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_ET)         |
 |siri_exm_FM       | Allows the exchange of the real-time status of facilities at a stop such as lifts, escalators, etc.     | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_FM)         |
 |siri_exm_GM       | Allows the exchange of the simple messages relating to public transport services        | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_GM)         |
-|siri_exm_PT       | Sends daily information on the operational timetable and associated vehicle running information.                       | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_PT)         |
+|siri_exm_PT       | Request for information on ordered/theoretical timetables   | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_PT)         |
 |siri_exm_SM       | Sends real-time arrival & departure information relating to a specific stop.                      | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SM)         |
 |siri_exm_ST       | Provide a stop-centric view of timetabled vehicle arrivals and departures at a designated stop.                      |[link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_ST)          |
 |siri_exm_SX       | Provides comprehensive description of an event                | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SX)         |
