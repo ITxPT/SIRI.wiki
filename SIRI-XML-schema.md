@@ -51,24 +51,22 @@ For example:
 ## Structure examples
 ### Information request on ordered/theoretical timetables
 
-|`ProductionTimetableRequest`|`ProductionTimetableRequest` | | +Structure| Information request on ordered/theoretical timetables|
+|***`ProductionTimetableRequest`***| | | +Structure| Information request on ordered/theoretical timetables|
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
-|Attribute | Version         |   1:1        | VersionString |Service `ProductionTimetable` version|
-|Endpoint properties       | **RequestTimestamp** | 1:1|xsd:dateTime | Request emission date |
-|Endpoint properties       |**MessageIdentifier** | 0:1  1:1 | MessageQualifier| Message identification number |
-|Line Topic   | ValidityPeriod| 0:1  1:1 | ClosedDateRangeStructure | Period for which you want the timetable information|
-|Line Topic       |Start| 1:1 | xsd:dateTime| Period start date and time |
-|Line Topic  |End| 1:1 | xsd:dateTime | Period end date and time  |
-|Line Topic | TimetableVersionRef | 0:1 | xsd:string | Known version of the theoretical reference system: only deviations from this
-will be transmitted  |
-|Line Topic | OperatorRef | 0:* | ➡️ OperatorCode| Identify the operator(s) for whom you wish to obtain information |
-|Line Topic | LineRef | 0:1 | ➡️ LineCode| Identify the line for which you want the information  |
-|Policy|  | |  | |
-|| IncrementalUpdates |  0:1  | xsd:boolean | Indicates whether only deviations from theoretical data are required or all information for the period. |
+|Attribute | ***Version***         |   1:1        | VersionString |Service `ProductionTimetable` version|
+|Endpoint properties       | ***RequestTimestamp*** | 1:1|xsd:dateTime | Request emission date |
+|Endpoint properties       |***MessageIdentifier*** | 0:1  1:1 | MessageQualifier| Message identification number |
+|Line Topic   | ***ValidityPeriod***| 0:1  1:1 | ClosedDateRangeStructure | Period for which you want the timetable information|
+|Line Topic       |***Start***| 1:1 | xsd:dateTime| Period start date and time |
+|Line Topic  |***End***| 1:1 | xsd:dateTime | Period end date and time  |
+|Line Topic | ***TimetableVersionRef*** | 0:1 | xsd:string | Known version of the theoretical reference system: only deviations from this will be transmitted  |
+|Line Topic | ***OperatorRef*** | 0:* | ➡️ OperatorCode| Identify the operator(s) for whom you wish to obtain information |
+|Line Topic | ***LineRef*** | 0:1 | ➡️ LineCode| Identify the line for which you want the information  |
+
 
 #### Example 
 
-Here is an XML example of `ProductionTimetableRequest` element with the architecture mentioned earlier
+Here is an XML example of `ProductionTimetableRequest` element with the architecture mentioned above
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -96,14 +94,46 @@ Here is an XML example of `ProductionTimetableRequest` element with the architec
 ```
 ### Subscription to ordered/theoretical timetable information 
 
-|`ProductionTimetableSubscriptionRequest`|   | | +Structure| Request for a subscription to *Production Timetable Service* SIRI service|
+|***`ProductionTimetableSubscriptionRequest`***|   | | +Structure| Request for a subscription to *Production Timetable Service* SIRI service|
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
-|Identity | SubscriberRef         |   0:1 1:1        | ➡️ParticipantCode | System requestor identifier |
-|Identity      | SubscriptionIdentifier | 1:1| SubscriptionQualifier | Subscription identifier for the system requestor |
-|Lease       |InitialTerminationTime |  1:1 | xsd:dateTime| Subscription end date and time  |
-|Request   | ProductionTimetableRequest|  1:1 | +Structure | See [ProductionTimeTableRequest](#information-request-on-orderedtheoretical-timetables)  |
+|Identity |***SubscriberRef***         |   0:1 1:1        | ➡️ParticipantCode | System requestor identifier |
+|Identity      | ***SubscriptionIdentifier*** | 1:1| SubscriptionQualifier | Subscription identifier for the system requestor |
+|Lease       |***InitialTerminationTime*** |  1:1 | xsd:dateTime| Subscription end date and time  |
+|Request   | ***ProductionTimetableRequest***|  1:1 | +Structure | See [ProductionTimeTableRequest](#information-request-on-orderedtheoretical-timetables)  |
 
+#### Example
 
+Here is an XML example of `ProductionTimetableSubscriptionRequest` with the architecture mentioned above
+```xml
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
+ <SubscriptionRequest>
+  <!--======ENDPOINT REFERENCES================================-->
+  <RequestTimestamp>2004-12-17T09:30:47-05:00</RequestTimestamp>
+  <RequestorRef>NADER</RequestorRef>
+  <!-- Subscriptiont 1  for VIS123 to Place 975 -->
+  <ProductionTimetableSubscriptionRequest>
+   <SubscriberRef>NADER</SubscriberRef>
+   <SubscriptionIdentifier>0000456</SubscriptionIdentifier>
+   <InitialTerminationTime>2001-12-17T09:30:47-05:00</InitialTerminationTime>
+   <ProductionTimetableRequest version="2.0">
+    <RequestTimestamp>2001-12-17T09:30:47-05:00</RequestTimestamp>
+    <ValidityPeriod>
+     <StartTime>2001-12-17T14:20:00</StartTime>
+     <EndTime>2001-12-18T14:20:00</EndTime>
+    </ValidityPeriod>
+    <TimetableVersionRef>002</TimetableVersionRef>
+    <OperatorRef>Smooth</OperatorRef>
+    <Lines>
+     <LineDirection>
+      <LineRef>123</LineRef>
+      <DirectionRef>Outbound</DirectionRef>
+     </LineDirection>
+    </Lines>
+   </ProductionTimetableRequest>
+  </ProductionTimetableSubscriptionRequest>
+ </SubscriptionRequest>
+</Siri>
+```
 ---
 # SIRI Schema Overview 
 
