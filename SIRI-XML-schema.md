@@ -199,19 +199,19 @@ For an XML document to be SIRI-conformant, it must include a [reference](https:/
 
 # XML Document Validation with SIRI
 
-XML document validation is the process of verifying a given XML document against its schema to ensure its correctness. For a document to be considered correct:
+XML document validation is the process of verifying a given XML document against its schema to ensure its correctness.
 
-| Validation Requirement                                           | Status   |
-|-----------------------------------------------------------------|---------------------|
-| It must be [well-formed XML](#Well-Formed-XML), adhering to the basic rules of XML syntax.                  | ✅                 |
-| It must conform to the SIRI XML Schema, following the specific structure and data types defined in the schema. | ✅                 |
-| It must also satisfy any referential integrity constraints imposed by the SIRI schema.   | ✅                 |
+To be validated successfully, an XML document shall be both:
 
+|Validation Requirement | |Status |
+|-----------------------|-----------|-------|
+| [**Well-formed**](#Well-Formed-XML) | comprise a set of tags that are syntactically correct XML so that it can be parsed | ✅ |
+| **Valid** | conform to any constraints expressed in the document as to data type and integrity of reference | ✅ |
 
 Validation is typically performed using [automated tools](https://github.com/TuThoThai/SIRI/wiki/Software-&-tools).
 
-
 ## Well Formed XML
+
 Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in the EW3C specification. 
 
 | Syntax Rule                                       | Status   |
