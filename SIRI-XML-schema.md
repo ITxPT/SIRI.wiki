@@ -48,7 +48,7 @@ For example:
 - Payload
 
 ---
-## Structure example
+## Structure examples
 ### Information request on ordered/theoretical timetables
 
 |`ProductionTimetableRequest`|`ProductionTimetableRequest` | | +Structure| Information request on ordered/theoretical timetables|
@@ -66,7 +66,44 @@ will be transmitted  |
 |Policy|  | |  | |
 || IncrementalUpdates |  0:1  | xsd:boolean | Indicates whether only deviations from theoretical data are required or all information for the period. |
 
+#### Example 
 
+Here is an XML example of `ProductionTimetableRequest` element with the architecture mentioned earlier
+
+```xml
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
+ <ServiceRequest>
+  <!--======ENDPOINT REFERENCES================================-->
+  <RequestTimestamp>2004-12-17T09:30:47-05:00</RequestTimestamp>
+  <RequestorRef>NADER</RequestorRef>
+  <ProductionTimetableRequest version="2.0">
+   <RequestTimestamp>2001-12-17T09:30:47-05:00</RequestTimestamp>
+   <ValidityPeriod>
+    <StartTime>2001-12-17T14:20:00</StartTime>
+    <EndTime>2001-12-18T14:20:00</EndTime>
+   </ValidityPeriod>
+   <TimetableVersionRef>002</TimetableVersionRef>
+   <OperatorRef>Smooth</OperatorRef>
+   <Lines>
+    <LineDirection>
+     <LineRef>123</LineRef>
+     <DirectionRef>Outbound</DirectionRef>
+    </LineDirection>
+   </Lines>
+  </ProductionTimetableRequest>
+ </ServiceRequest>
+</Siri>
+```
+### Subscription to ordered/theoretical timetable information 
+
+|`ProductionTimetableSubscriptionRequest`|`roductionTimetableSubscriptionRequest` | | +Structure| Request for a subscription to *Production Timetable Service* SIRI service|
+|----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
+|Identity | SubscriberRef         |   0:1 1:1        | ➡️ParticipantCode | System requestor identifier |
+|Identity      | SubscriptionIdentifier | 1:1| SubscriptionQualifier | Subscription identifier for the system requestor |
+|Lease       |InitialTerminationTime |  1:1 | xsd:dateTime| Subscription end date and time  |
+|Request   | ProductionTimetableRequest|  1:1 | +Structure | See [ProductionTimeTableRequest](#Information_request_on_ordered/theoretical_timetables)  |
+
+---
 # SIRI Schema Overview 
 
 The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
