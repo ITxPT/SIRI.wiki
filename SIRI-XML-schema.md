@@ -1,4 +1,13 @@
 # SIRI XML Document Structure 
+
+A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
+
+Here is an example
+
+```xml
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
+```
+
 ## Notation for XML model structures of SIRI messages
 ### General 
 
@@ -38,71 +47,25 @@ For example:
 - Status
 - Payload
 
-## ID management
-### Stop identifiers
-
-For the record, SIRI identifiers are NMTOKENs and must therefore respect the [syntax](https://www.w3.org/TR/xmlschema11-2/#NMTOKEN), i.e. contain only:
-
-- letters 
-- numbers 
-- dots [ . ]  
-- hyphens [ - ]
-- underscores [ _ ]
-- colons [ : ] (no spaces)
-
 ---
-A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
+## Structure example
+### Information request on ordered/theoretical timetables
 
-Here is an example
+|`ProductionTimetableRequest`|`ProductionTimetableRequest` | | +Structure| Information request on ordered/theoretical timetables|
+|----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
+|Attribute | Version         |   1:1        | VersionString |Service `ProductionTimetable` version|
+|Endpoint properties       | **RequestTimestamp** | 1:1|xsd:dateTime | Request emission date |
+|Endpoint properties       |**MessageIdentifier** | 0:1  1:1 | MessageQualifier| Message identification number |
+|Line Topic   | ValidityPeriod| 0:1  1:1 | ClosedDateRangeStructure | Period for which you want the timetable information|
+|Line Topic       |Start| 1:1 | xsd:dateTime| Period start date and time |
+|Line Topic  |End| 1:1 | xsd:dateTime | Period end date and time  |
+|Line Topic | TimetableVersionRef | 0:1 | xsd:string | Known version of the theoretical reference system: only deviations from this
+will be transmitted  |
+|Line Topic | OperatorRef | 0:* | ➡️ OperatorCode| Identify the operator(s) for whom you wish to obtain information |
+|Line Topic | LineRef | 0:1 | ➡️ LineCode| Identify the line for which you want the information  |
+|Policy|  | |  | |
+|| IncrementalUpdates |  0:1  | xsd:boolean | Indicates whether only deviations from theoretical data are required or all information for the period. |
 
-```xml
-<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
-```
-
-## Structure of the xxxDelivery element
-The **`xxxDelivery`** element consists of two sections:
-
-### 1. Header
-
-The header contains a mandatory `ResponseTimestamp` element
-
-### 2. Payload
-**corresponds to the description of the object itself independently of any and other headers**
-
-### Example
-
-Here's an example of a `ServiceDelivery` element with a header and a payload 
-
-```xml 
-<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
- <ServiceDelivery>
-  <!--=======HEADER================================================== -->
-  <ResponseTimestamp>2004-12-17T09:30:46-05:00</ResponseTimestamp>
-  <ProducerRef>KUBRICK</ProducerRef>
-  <Status>true</Status>
-  <MoreData>false</MoreData>
-  <!--=======PAYLOAD============================================== -->
-  <GeneralMessageDelivery version="2.0">
-   <ResponseTimestamp>2001-12-17T09:30:47.0Z</ResponseTimestamp>
-   <RequestMessageRef>12345</RequestMessageRef>
-   <Status>true</Status>
-   <GeneralMessage formatRef="string">
-    <RecordedAtTime>2001-12-17T09:30:47.0Z</RecordedAtTime>
-    <InfoMessageIdentifier>00034567</InfoMessageIdentifier>
-    <InfoMessageVersion>2</InfoMessageVersion>
-    <InfoChannelRef>WARNINGS</InfoChannelRef>
-    <ValidUntilTime>2001-12-17T09:30:47.0Z</ValidUntilTime>
-    <Content>Beware the Ides of March</Content>
-   </GeneralMessage>
-   <GeneralMessageCancellation>
-    <RecordedAtTime>2001-12-17T09:30:47.0Z</RecordedAtTime>
-    <InfoMessageIdentifier>00034564</InfoMessageIdentifier>
-    <InfoChannelRef>WARNINGS</InfoChannelRef>
-   </GeneralMessageCancellation>
-  </GeneralMessageDelivery>
- </ServiceDelivery>
-</Siri>
-```
 
 # SIRI Schema Overview 
 
