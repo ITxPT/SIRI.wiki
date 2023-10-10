@@ -134,6 +134,60 @@ Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://git
  </SubscriptionRequest>
 </Siri>
 ```
+### Response
+
+|***`ProductionTimeTableDelivery`***|   | | +Structure| Provides the applicable races for a route |
+|----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
+| Log |***RecordedAtTime***         | 1:1 | xsd:dateTime | Date and time at which this data was produced |
+|Line      | ***LinRef*** | 1:1|  ➡️LineCode | Line identifier |
+|Line      |***DirectionRef*** |  1:1 | ➡️DirectionCode | Identifies the direction  |
+|Journeys  | ***DatedVehicleJourney***|  1:1 | +Structure | Race timetable description  |
+
+#### Example
+
+Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_response.xml) with the architecture mentioned above
+
+```xml
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
+ <ServiceDelivery>
+  <!--=======HEADER================================================== -->
+  <ResponseTimestamp>2004-12-17T09:30:46-05:00</ResponseTimestamp>
+  <ProducerRef>KUBRICK</ProducerRef>
+  <Status>true</Status>
+  <MoreData>false</MoreData>
+  <!--=======PAYLOAD============================================== -->
+  <ProductionTimetableDelivery version="2.0">
+   <ResponseTimestamp>2001-12-17T09:30:47-05:00</ResponseTimestamp>
+   <SubscriberRef>NADER</SubscriberRef>
+   <SubscriptionRef>00123456</SubscriptionRef>
+   <Status>true</Status>
+   <ValidUntil>2001-12-17T10:30:47-05:00</ValidUntil>
+   <DatedTimetableVersionFrame>
+    <RecordedAtTime>2001-12-17T09:30:47-05:00</RecordedAtTime>
+    <VersionRef>1.1</VersionRef>
+    <!-- JP Info Group -->
+    <LineRef>123</LineRef>
+    <DirectionRef>Out</DirectionRef>
+    <PublishedLineName xml:lang="EN">String</PublishedLineName>
+    <DirectionName xml:lang="EN">Outbound</DirectionName>
+    <!-- Service Info Group -->
+    <OperatorRef>Smooth</OperatorRef>
+    <ProductCategoryRef>AllCats</ProductCategoryRef>
+    <ServiceFeatureRef>CyclesPermitted</ServiceFeatureRef>
+    <VehicleFeatureRef>LowStep</VehicleFeatureRef>
+    <LineNote>Special services at Easter</LineNote>
+    <!-- Timetable real-time info Group -->
+    <Monitored>true</Monitored>
+    <DatedVehicleJourney>
+     <!-- Identity Group -->
+       [...]
+    </DatedVehicleJourney>
+   </DatedTimetableVersionFrame>
+  </ProductionTimetableDelivery>
+ </ServiceDelivery>
+</Siri>
+
+```
 ---
 # SIRI Schema Overview 
 
