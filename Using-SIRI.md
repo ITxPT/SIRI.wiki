@@ -1,6 +1,6 @@
 # How to use example files
 
-**Request/Response & Subscribe/Publish Protocol**
+**Request/Response & Subscribe/Publish Protocol** *(The different types of flow are described [here](https://github.com/TuThoThai/SIRI/wiki/SIRI-XML-schema#different-types-of-flow))*
 
 - SIRI supports a synchronous request/response protocol and an asynchronous subscribe/publish protocol.
 - Data exchange involves a request message from a client consumer and a corresponding response message from a producer server.
@@ -13,16 +13,16 @@
 |Name| Description| link to example file|
 |----|------------|---------------------|
 | siri_exa_framework |                       | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exa_framework)         |
-|siri_exm_CM       | Updates connection management during operation                      | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_CM )         |
-|siri_exm_CT       | Allows the exchange of the planned connections of public transport services at a stop                     | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_CT)         |
-|siri_exm_ET       | Sends real-time information on timetable, including changes based on the production service and on actual running conditions.                        | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_ET)         |
+|siri_exm_CM       | Provide information about the expected arrival of a feeder vehicle to the operator of a connecting distributor service | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_CM )         |
+|siri_exm_CT       | Provide information about the scheduled arrivals of a feeder vehicle to the operator of a connecting distributor service.                     | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_CT)      |
+|siri_exm_ET       | Provision of information on the actual progress of Vehicle Journeys operating a specific service Lines, detailing expected arrival and departure times at specific stops on a planned route.          | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_ET)         |
 |siri_exm_FM       | Allows the exchange of the real-time status of facilities at a stop such as lifts, escalators, etc.     | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_FM)         |
-|siri_exm_GM       | Allows the exchange of the simple messages relating to public transport services        | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_GM)         |
-|siri_exm_PT       | Request for information on ordered/theoretical timetables   | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_PT)         |
-|siri_exm_SM       | Sends real-time arrival & departure information relating to a specific stop.                      | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SM)         |
+|siri_exm_GM       | Exchange informative messages between identified individuals in free or an arbitrary structured format.     | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_GM)         |
+|siri_exm_PT       | Provision of information on the planned progress of vehicles operating a specific service.   | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_PT)         |
+|siri_exm_SM       | Provision of information on services due to call at a stop.   | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SM)         |
 |siri_exm_ST       | Provide a stop-centric view of timetabled vehicle arrivals and departures at a designated stop.                      |[link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_ST)          |
-|siri_exm_SX       | Provides comprehensive description of an event                | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SX)         |
-|siri_exm_VM       | The VehicleMonitoring returns the position of a VEHICLE or group of VEHICLEs  | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_VM)        |
+|siri_exm_SX       | Exchange incident and road performance data.               | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_SX)         |
+|siri_exm_VM       | Provision of information on the current location and status of a set of vehicles. | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_VM)        |
 |siri_exu_capability |                       | [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_VM)         |
 |siri_exu_discovery  |                       |  [link](https://github.com/TuThoThai/SIRI/tree/master/examples/siri_exm_VM)        |
 
