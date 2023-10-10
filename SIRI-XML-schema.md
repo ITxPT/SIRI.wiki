@@ -12,7 +12,7 @@ constraints.
 
 |Organizational Group | Name of Element | Min : Max | Data Type | Description |
 |---------------------|-----------------|-----------|-----------|-------------|
-|MessageResponse      |                 |           |+Structure |Returns data for a Message Request|
+|**`MessageResponse`**     |                 |           |+Structure |Returns data for a Message Request|
 |Attributes      | **srsName**                |  0:1         | xsd:string |Default GML coordinate format for any spatial points defined in response by Coordinates parameter |
 |Log        | **ResponseTimestamp** | **1:1** |xsd:dateTime| Time individual response element was created |
 |Endpoint         |**ProducerRef** | 0:1 | ➡️ ParticipantCode| Participant reference that identifies producer of data. May be available from context |
