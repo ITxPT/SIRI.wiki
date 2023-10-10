@@ -7,7 +7,7 @@ LEADER | | 1:1 | xxxDelivery | voir xxxDelivery.
 
 The Leader is (indirectly) defined in the SIRI specification [R6] by the following attributes
 
-| **xxxDelivery** | xxxDelivery |  | +Structure | Delivery for xxx Service |
+| **xxxDelivery** | xxxDelivery | Min : Max  | Data Type | Delivery for xxx Service |
 |-------------|-------------|--|------------|--------------------------|
 | **Log**        |ResponseTimestamp | 1:1 |xsd:dateTime| Time individual response element was created |
 |**Endpoint properties**         |RequestMessageRef | 0:1 | ➡️ MessageQualifier| For direct requests, Identifier of request that this Delivery satisfies |
