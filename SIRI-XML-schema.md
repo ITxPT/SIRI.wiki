@@ -239,3 +239,11 @@ An XML document is considered conformant if it successfully validates against it
 - Data types must satisfy their specified format, e.g., date, time, boolean, integer, URI, etc.
 
 ## Ensuring Integrity in SIRI XML schema 
+
+XML schemas often include constraints to ensure the elements within a document maintain integrity. 4 critical aspects of integrity are:
+|Constraint / Integrity | Description |
+|----|-----|
+|Domain constraints |SIRI defines a number of domain constraints for its XML elements and attributes. For example, the **`VehicleRef`** element must contain a reference to a valid vehicle, and the **`ArrivalExpectedTime`** element must contain a valid time value.|
+|Entity integrity |SIRI defines a number of entity integrity constraints for its XML entities. For example, the **`Vehicle`** entity must have a unique identifier.|-----|
+|Referential integrity | SIRI defines a number of referential integrity constraints for its XML entities. For example, the **`VehicleJourneyRef`** element must contain a reference to a valid vehicle journey.|
+|Key constraints |SIRI defines a number of key constraints for its XML elements and attributes. For example, the **`StopPointRef`** element must have a unique identifier within a given route.|
