@@ -13,21 +13,19 @@ constraints.
 |Organizational Group | Name of Element | Min : Max | Data Type | Description |
 |---------------------|-----------------|-----------|-----------|-------------|
 |MessageResponse      |                 |           |+Structure |Returns data for a Message Request|
-|**Attributes**      | srsName                |  0:1         | xsd:string |Default GML coordinate format for any spatial points defined in response by Coordinates parameter |
-| **Log**        | ResponseTimestamp | 1:1 |xsd:dateTime| Time individual response element was created |
-|**Endpoint**         |ProducerRef | 0:1 | ➡️ ParticipantCode| Participant reference that identifies producer of data. May be available from context |
-|**Endpoint**   | ::: | 0:1 | AddGroup | MyAddress Group elements |
-|**Status**       |Status| 0:1 | xsd:boolean | Whether the complete request could be processed
-successfully or not. Default is true |
-| **Status** |ErrorCondition  | 0:1 | See below | Description of any error or warning conditions that
-apply to the overall request |
-|**Status**|   |  | choice | One of the following Error codes |
-|**Status**| a)CapabilityNotSupportedError |  -1:1  | + Error | Error: Capability not supported |
-|**Status**| b)OtherError |  -1:1  | + Error | Error other than a well defined category |
-|**Status**| Description |  0:1  | ➡️ ErrorDescription | Description of  Error |
-|**Payload**| ExpectedLifeTime |  1:1  | PositiveDurationType | How long I expect to live. Time interval |
-|**Payload**| MyWay |  0:1  | foo bar | Which way I did it. Default is ´*foo*´ |
-|**Payload**| XxxDelivery |  0:*  | +Structure | See SIRI Part 3 - Functional Service and [SIRI Framework](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework) |
+|Attributes      | **srsName**                |  0:1         | xsd:string |Default GML coordinate format for any spatial points defined in response by Coordinates parameter |
+|Log        | **ResponseTimestamp** | **1:1** |xsd:dateTime| Time individual response element was created |
+|Endpoint         |**ProducerRef** | 0:1 | ➡️ ParticipantCode| Participant reference that identifies producer of data. May be available from context |
+|Endpoint   | ::: | 0:1 | AddGroup | MyAddress Group elements |
+|Status       |**Status**| 0:1 | xsd:boolean | Whether the complete request could be processed successfully or not. Default is true |
+| Status |**ErrorCondition**  | 0:1 | See below | Description of any error or warning conditions that apply to the overall request |
+|Status|   |  | choice | One of the following Error codes |
+|Status| **a)CapabilityNotSupportedError** | **-1:1**  | + Error | Error: Capability not supported |
+|Status| **b)OtherError** |  **-1:1**  | + Error | Error other than a well defined category |
+|Status| **Description** |  0:1  | ➡️ ErrorDescription | Description of  Error |
+|Payload| **ExpectedLifeTime** |  **1:1**  | PositiveDurationType | How long I expect to live. Time interval |
+|Payload| **MyWay** |  0:1  | foo bar | Which way I did it. Default is ´*foo*´ |
+|Payload| **XxxDelivery** |  0:*  | +Structure | See SIRI Part 3 - Functional Service and [SIRI Framework](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework) |
 ---
 A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
 
