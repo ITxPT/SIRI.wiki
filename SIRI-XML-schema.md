@@ -237,3 +237,5 @@ An XML document is considered conformant if it successfully validates against it
 ### Data Type Validation
 - Values for enumerations must be one of the allowed values.
 - Data types must satisfy their specified format, e.g., date, time, boolean, integer, URI, etc.
+
+## Ensuring Integrity in SIRI XML schema 
