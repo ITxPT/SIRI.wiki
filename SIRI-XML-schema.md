@@ -48,8 +48,8 @@ For example:
 - Payload
 
 ---
-## Structure examples
-### Information request on ordered/theoretical timetables
+## Different types of flow
+### Request
 
 |***`ProductionTimetableRequest`***| | | +Structure| Information request on ordered/theoretical timetables|
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
@@ -64,7 +64,7 @@ For example:
 |Line Topic | ***LineRef*** | 0:1 | ➡️ LineCode| Identify the line for which you want the information  |
 
 
-#### Example 
+#### Example of information request on ordered/theoretical timetables
 
 Here is an XML example of [`ProductionTimetableRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
 
@@ -92,16 +92,16 @@ Here is an XML example of [`ProductionTimetableRequest`](https://github.com/TuTh
  </ServiceRequest>
 </Siri>
 ```
-### Subscription to ordered/theoretical timetable information 
+### Subscription 
 
 |***`ProductionTimetableSubscriptionRequest`***|   | | +Structure| Request for a subscription to *Production Timetable Service* SIRI service|
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
 |Identity |***SubscriberRef***         |   0:1 1:1        | ➡️ParticipantCode | System requestor identifier |
 |Identity      | ***SubscriptionIdentifier*** | 1:1| SubscriptionQualifier | Subscription identifier for the system requestor |
 |Lease       |***InitialTerminationTime*** |  1:1 | xsd:dateTime| Subscription end date and time  |
-|Request   | ***ProductionTimetableRequest***|  1:1 | +Structure | See [ProductionTimeTableRequest](#information-request-on-orderedtheoretical-timetables)  |
+|Request   | ***ProductionTimetableRequest***|  1:1 | +Structure | See [ProductionTimeTableRequest](#request)  |
 
-#### Example
+#### Example of subscription to ordered/theoretical timetable information 
 
 Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
 ```xml
