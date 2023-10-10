@@ -101,7 +101,8 @@ Here is an XML example of `ProductionTimetableRequest` element with the architec
 |Identity | SubscriberRef         |   0:1 1:1        | ➡️ParticipantCode | System requestor identifier |
 |Identity      | SubscriptionIdentifier | 1:1| SubscriptionQualifier | Subscription identifier for the system requestor |
 |Lease       |InitialTerminationTime |  1:1 | xsd:dateTime| Subscription end date and time  |
-|Request   | ProductionTimetableRequest|  1:1 | +Structure | See [ProductionTimeTableRequest](#Information-request-on-ordered/theoretical-timetables)  |
+|Request   | ProductionTimetableRequest|  1:1 | +Structure | See [ProductionTimeTableRequest](#information-request-on-orderedtheoretical-timetables)  |
+
 
 ---
 # SIRI Schema Overview 
