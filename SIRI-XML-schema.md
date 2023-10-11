@@ -140,7 +140,7 @@ Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://git
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
 | Attribute |***Version***         | 1:1 | VersionString | Production Timetable service version number, integrating le profile version number |
 |LEADER      | [:: ](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework#structure-leader)| 1:1| xxDelivery |  |
-| Payload  | ***DatedTimetableVersionFrame***|  1:* | +Structure |   |
+| Payload  | ***DatedTimetableVersionFrame***|  0:* | +Structure |   |
 
 #### Example
 
