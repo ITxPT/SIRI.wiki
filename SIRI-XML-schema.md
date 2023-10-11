@@ -138,10 +138,9 @@ Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://git
 
 |***`ProductionTimeTableDelivery`***|   | | +Structure| Provides the applicable races for a route |
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
-| Log |***RecordedAtTime***         | 1:1 | xsd:dateTime | Date and time at which this data was produced |
-|Line      | ***LinRef*** | 1:1|  ➡️LineCode | Line identifier |
-|Line      |***DirectionRef*** |  1:1 | ➡️DirectionCode | Identifies the direction  |
-|Journeys  | ***DatedVehicleJourney***|  1:1 | +Structure | Race timetable description  |
+| Attribute |***Version***         | 1:1 | VersionString | Production Timetable service version number, integrating le profile version number |
+|LEADER      | [:: ](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework#structure-leader)| 1:1| xxDelivery |  |
+| Payload  | ***DatedTimetableVersionFrame***|  1:* | +Structure |   |
 
 #### Example
 
