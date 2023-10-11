@@ -1,4 +1,4 @@
-# Structure LEADER definition
+# Structure LEADER 
 
 The description of SIRI services refers to a LEADER structure.
 
@@ -28,3 +28,5 @@ The Leader is (indirectly) defined in the SIRI specification by the following at
 |**Status**| ValidUntil |  0:1  | xsd:dateTime  | End of data horizon of the data producer |
 |**Status**| ShortestPossibleCycle |  0:1  | PositiveDurationType  | Minimum interval at which updates can be sent |
 |    | DefaultLanguage |  0:1  | Xsd:language | Default language for text elements |
+
+The LEADER structure is used in both SIRI request/response and publish/subscribe communication patterns. In SIRI request/response, the LEADER message is used to return the response to a SIRI service request. In SIRI publish/subscribe, the LEADER message is used to deliver updates to subscribers.
