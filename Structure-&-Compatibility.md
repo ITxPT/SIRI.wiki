@@ -96,3 +96,41 @@ The schema to use to validate the document is given by the **`xsi:schemaLocation
  </ServiceDelivery>
 </Siri>
 ```
+
+## Ensuring Compatibility in SIRI Schema Evolution
+
+When developing new versions of software, it's highly desirable to maintain **backward compatibility**, which means that the software should **still work with older data artifacts**, such as XML documents created under previous versions. SIRI schema evolution aims to support compatibility with previous versions.
+
+**Guidelines for Compatibility**
+
+In the context of XML schema, several considerations apply to ensuring compatibility.
+
+* **The following changes can break strict XML document compatibility, causing previously valid documents to fail validation:**
+
+    * Changing the names of existing elements or attributes.
+    * Changing the values of existing enumerations (e.g., correcting typos).
+    * Changing the default value for an attribute.
+    * Deleting an existing tag.
+    * Deleting an existing attribute.
+    * Changing the order of existing elements.
+    * Reducing the cardinality of an existing element.
+    * Making an optional element mandatory.
+    * Making the definitions of a data type stricter (e.g., requiring a name to begin with "X").
+
+* **The following change does not break strict compatibility, but changes the semantics of the interpretation:**
+
+    * Adding a default value for an attribute.
+
+* **The following changes do not break backwards compatibility of XML documents (but may require an updated binding):**
+
+    * Adding new tags or elements.
+    * Adding new enumeration values to an existing element.
+    * Changing comments on elements.
+    * Adding an XML group to organize elements in the existing sequence.
+    * Increasing the cardinality of an existing element.
+    * Making a mandatory element optional (unless this introduces ambiguity with succeeding elements).
+    * Replacing a choice with an element whose substitution group covers all the choice elements.
+
+**Deprecated Changes**
+
+Certain changes that break strict compatibility, such as correcting the spelling of an enumeration or dropping an element or attribute, can be done in a backward-compatible way by retaining the old element or value with a "deprecated" status. The deprecated value may be dropped after a while at an appropriate major release.
