@@ -1,3 +1,60 @@
+# SIRI XML model 
+
+The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/blob/master/xsd/siri.xsd) schema.
+
+The SIRI XML model includes elements for representing a wide range of public transport data, such as:
+
+- Vehicles
+- Journeys
+- Stops
+- Lines
+- Services
+- Schedules
+- Real-time information
+
+Here is an example of a simple SIRI XML message:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Siri xmlns="http://www.siri.org.uk/siri">
+  <ServiceRequest>
+    <VehicleMonitoringRequest>
+      <VehicleRef>
+        <VehicleID>12345</VehicleID>
+      </VehicleRef>
+    </VehicleMonitoringRequest>
+  </ServiceRequest>
+</Siri>
+```
+This message is a request for the current location of the vehicle with the ID 12345. The response to this message would be a SIRI XML message containing the vehicle's location information.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Siri xmlns="http://www.siri.org.uk/siri">
+  <ServiceDelivery>
+    <VehicleMonitoringDelivery>
+      <VehicleMonitoringResponse>
+        <VehicleActivity>
+          <VehicleRef>
+            <VehicleID>12345</VehicleID>
+          </VehicleRef>
+          <Position>
+            <Latitude>57.7</Latitude>
+            <Longitude>12.1</Longitude>
+          </Position>
+          <Bearing>0</Bearing>
+          <Speed>50</Speed>
+        </VehicleActivity>
+      </VehicleMonitoringResponse>
+    </VehicleMonitoringDelivery>
+  </ServiceDelivery>
+</Siri>
+```
+
+This response contains the current location of the vehicle with the ID 12345. The vehicle is currently located at latitude 57.7 and longitude 12.1, and it is traveling at a speed of 50 km/h on a bearing of 0 degrees.
+
+This is just a simple example of a SIRI request/response message. The SIRI XML model can be used to exchange a wide variety of public transport data, including journey plans, real-time information, and service disruptions. See more information on the [SIRI XML schema](https://github.com/TuThoThai/SIRI/wiki/SIRI-XML-schema#siri-xml-document-structure) or see [examples of SIRI services use cases](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
+
 # Structure LEADER 
 
 The description of SIRI services refers to a LEADER structure.
