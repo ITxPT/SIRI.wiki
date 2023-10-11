@@ -41,7 +41,6 @@
 |Netherlands| Specified but not yet in operation|✅| |
 
 ## Data categories 
-## Data categories 
 
 | Level of service (LOS)   | Static data                |
 |--------------------------|----------------------------|
