@@ -20,39 +20,39 @@ For each SIRI-XML release the top level directory contains:
 \schema\1.00\Releases-notes [List of changes]   
 \schema\1.00\Siri-spp    [Altova XmlSpy PROJECT]
 \schema\1.00\Siri-xpr    [Oxygen PROJECT]
-\schema\1.00\.travis.yml 
+\schema\1.00\.travis.yml [Travis CI configuration file for automated testing of the SIRI schemas.]
 \schema\1.00\xsd                [XSD schemas]
 
-	\schema\1.00\xsd\siri.xsd
-	\schema\1.00\xsd\siriSg.xsd
-	\schema\1.00\xsd\siri_all_functionalServices.xsd
-	\schema\1.00\xsd\siri_connectionMonitoring_service.xsd
-	\schema\1.00\xsd\siri_connectionTimetable_service.xsd
-        \schema\1.00\xsd\siri_discovery.xsd
-        \schema\1.00\xsd\siri_estimatedTimetable_service.xsd
-        \schema\1.00\xsd\siri_facilityMonitoring_service.xsd
-        \schema\1.00\xsd\siri_generalMessage_service.xsd
-        \schema\1.00\xsd\siri_situationExchange_service.xsd
-        \schema\1.00\xsd\siri_stopMonitoring_service.xsd
-        \schema\1.00\xsd\siri_stopTimetable_service.xsd
-        \schema\1.00\xsd\siri_vehicleMonitoring_service.xsd
-        \schema\1.00\xsd\siri_wsConsumer-Document.wsdl
-        \schema\1.00\xsd\siri_wsConsumer-WSDL2.wsdl
-        \schema\1.00\xsd\siri_wsConsumer.wsdl
-        \schema\1.00\xsd\siri_wsProducer-Document.wsdl
-        \schema\1.00\xsd\siri_wsProducer-WSDL2.wsdl
-        \schema\1.00\xsd\siri_wsProducer.wsdl
+	\schema\1.00\xsd\siri.xsd [SIRI base schema]
+	\schema\1.00\xsd\siriSg.xsd [SIRI supplementary schema]
+	\schema\1.00\xsd\siri_all_functionalServices.xsd [Imports all of the SIRI functional service schemas]
+	\schema\1.00\xsd\siri_connectionMonitoring_service.xsd [The SIRI connection monitoring service schema]
+	\schema\1.00\xsd\siri_connectionTimetable_service.xsd [The SIRI connection timetable service schema]
+        \schema\1.00\xsd\siri_discovery.xsd [The SIRI discovery service schema]
+        \schema\1.00\xsd\siri_estimatedTimetable_service.xsd [The SIRI estimated timetable service schema]
+        \schema\1.00\xsd\siri_facilityMonitoring_service.xsd [The SIRI facility monitoring service schema]
+        \schema\1.00\xsd\siri_generalMessage_service.xsd [The SIRI general message service schema]
+        \schema\1.00\xsd\siri_situationExchange_service.xsd [The SIRI situation exchange service schema]
+        \schema\1.00\xsd\siri_stopMonitoring_service.xsd [The SIRI stop monitoring service schema]
+        \schema\1.00\xsd\siri_stopTimetable_service.xsd [The SIRI stop timetable service schema] 
+        \schema\1.00\xsd\siri_vehicleMonitoring_service.xsd [The SIRI vehicle monitoring service schema]
+        \schema\1.00\xsd\siri_wsConsumer-Document.wsdl [A WSDL file for the SIRI web service consumer (Document)]
+        \schema\1.00\xsd\siri_wsConsumer-WSDL2.wsdl [A WSDL file for the SIRI web service consumer (WSDL2)]
+        \schema\1.00\xsd\siri_wsConsumer.wsdl [A WSDL file for the SIRI web service consumer]
+        \schema\1.00\xsd\siri_wsProducer-Document.wsdl [ A WSDL file for the SIRI web service producer (Document)]
+        \schema\1.00\xsd\siri_wsProducer-WSDL2.wsdl [A WSDL file for the SIRI web service producer (WSDL2)]
+        \schema\1.00\xsd\siri_wsProducer.wsdl [A WSDL file for the SIRI web service producer]
 
-	\schema\1.00\xsd\acsb\...
-	\schema\1.00\xsd\datex2\... (Common Framework elements)
-	\schema\1.00\xsd\gml\...
-	\schema\1.00\xsd\ifotp\... (Timetable Model)
-	\schema\1.00\xsd\siri\... (Fares Model)
-        \schema\1.00\xsd\siri_model\... (New modes)
-	\schema\1.00\xsd\siri_model_discovery\...
-	\schema\1.00\xsd\siri_utility\...
-	\schema\1.00\xsd\wsdl_model\...
-	\schema\1.00\xsd\xml\...
+	\schema\1.00\xsd\acsb\... [ACSB namespace]
+	\schema\1.00\xsd\datex2\... [DATEX II namespace]
+	\schema\1.00\xsd\gml\... [Geography Markup Language namespace]
+	\schema\1.00\xsd\ifotp\... [International Federation of Public Transport Fare Information Model namespace]
+	\schema\1.00\xsd\siri\... [SIRI namespace]
+        \schema\1.00\xsd\siri_model\... [SIRI model namespace]
+	\schema\1.00\xsd\siri_model_discovery\... [SIRI model discovery namespace]
+	\schema\1.00\xsd\siri_utility\... [SIRI utility namespace]
+	\schema\1.00\xsd\wsdl_model\... [WSDL model namespace]
+	\schema\1.00\xsd\xml\... [W3C XML namespace]
 
 \schema\1.00\examples\... [Example  xml documents]
         \schema\1.00\examples\siri_exa_framework\...
