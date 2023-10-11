@@ -189,6 +189,11 @@ Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/TuT
 
 ```
 ---
+
+## More information
+
+The structure examples mentioned above are applicable to the Production Timetable SIRI service, and they may vary depending on the specific service. You can also find additional structure examples [here](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
+
 # SIRI Schema Overview 
 
 The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
