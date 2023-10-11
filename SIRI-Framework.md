@@ -1,6 +1,32 @@
+# SIRI Functional Services
+
+SIRI provides a number of functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/tree/master/xsd/siri) schema.
+
+| Service Name | Definition |
+|---|---|
+| Production Timetable (SIRI-PT) | Allows clients to request and receive the timetable for a specific public transport service. |
+| Estimated Timetable (SIRI-ET) | Allows clients to request and receive the estimated timetable for a specific public transport service. |
+| Stop Timetable (SIRI-ST) | Allows clients to request and receive the timetable for a specific stop. |
+| Stop Monitoring (SIRI-SM) | Allows clients to request and receive real-time information about the arrival and departure of vehicles at a specific stop. |
+| Vehicle Monitoring (SIRI-VM) | Allows clients to request and receive real-time information about the location and status of vehicles. |
+| Connection Timetable (SIRI-CT) | Allows clients to request and receive the timetable for a journey that involves multiple public transport services. |
+| Connection Monitoring (SIRI-CM) | Allows clients to request and receive real-time information about the arrival and departure of vehicles at a specific stop that are part of a journey that involves multiple public transport services. |
+| General Message (SIRI-GM) | Allows clients to exchange general messages about public transport services. |
+
+**Benefits of using SIRI functional services**
+
+SIRI functional services can be used to develop a wide range of public transport applications. For example, SIRI can be used to develop:
+
+* Public transport information websites and apps
+* Real-time vehicle tracking systems
+* Passenger information systems
+* Journey planning systems
+* Traffic management systems
+
+Examples of these services can be found [here](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
 # SIRI XML model 
 
-The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/blob/master/xsd/siri.xsd) schema.
+The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/tree/master/xsd/siri) schema.
 
 The SIRI XML model includes elements for representing a wide range of public transport data, such as:
 
