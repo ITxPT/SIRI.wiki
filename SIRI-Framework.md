@@ -83,7 +83,7 @@ This is just a simple example of a SIRI request/response message. The SIRI XML m
 
 # Structure LEADER 
 
-The description of SIRI services refers to a LEADER structure.
+The description of SIRI services refers to a LEADER structure. It is a container element that is used to exchange SIRI messages between different systems.
 
 LEADER | | 1:1 | xxxDelivery | voir xxxDelivery.
 -- | -- | -- | -- | --
