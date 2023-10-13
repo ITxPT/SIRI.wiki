@@ -10,7 +10,7 @@ A modular schema design offers several advantages within the context of SIRI:
 
 - **Isolation of Changes:** When updates or changes are necessary, they can be confined to the relevant schema components, minimizing the impact on the entire system.
 
-- **Recommended XML Editors:** To effectively navigate and edit the schema, it is strongly recommended to use specialized [XML editors](https://github.com/TuThoThai/SIRI/wiki/Software-&-Tools#some-xml-editors) such as XmlSpy or Oxygen. These editors enhance the development experience and ensure compliance with the SIRI schema.
+- **Recommended XML Editors:** To effectively navigate and edit the schema, it is strongly recommended to use specialized [XML editors](https://github.com/ITxPT/SIRI/wiki/Software-&-Tools#some-xml-editors) such as XmlSpy or Oxygen. These editors enhance the development experience and ensure compliance with the SIRI schema.
 
 ---
 ## Folders
