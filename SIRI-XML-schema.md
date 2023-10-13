@@ -1,4 +1,4 @@
-# SIRI XML Document Structure 
+# SIRI XML document structure 
 
 A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
 
@@ -17,7 +17,7 @@ a complex message. To save space, table headings are not repeated on individual 
 in the example. The tables use a consistent set of conventions to describe the XML elements and their
 constraints.
 
-**Example of XML Structure Notation**
+**Example of XML structure notation**
 
 |Organizational Group | Name of Element | Min : Max | Data Type | Description |
 |---------------------|-----------------|-----------|-----------|-------------|
@@ -193,7 +193,7 @@ Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/ITx
 
 The structure examples mentioned above are applicable to the Production Timetable SIRI service, and they may vary depending on the specific service. You can also find additional structure examples [here](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files).
 
-# SIRI Schema Overview 
+# SIRI schema overview 
 
 The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
 
@@ -201,7 +201,7 @@ The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a n
 
 For an XML document to be SIRI-conformant, it must include a [reference](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility#referencing-the-siri-schema-in-the-xml-documents) to the root schema file (usually siri.xsd).
 
-# XML Document Validation with SIRI
+# XML document validation with SIRI
 
 XML document validation is the process of verifying a given XML document against its schema to ensure its correctness.
 
@@ -214,7 +214,7 @@ To be validated successfully, an XML document shall be both:
 
 Validation is typically performed using [automated tools](https://github.com/ITxPT/SIRI/wiki/Software-&-tools).
 
-## Well Formed XML
+## Well formed XML
 
 Well-formed XML is XML that meets the basic  syntax rules for XML as laid down in the EW3C specification. 
 
@@ -224,25 +224,25 @@ Well-formed XML is XML that meets the basic  syntax rules for XML as laid down i
 | All data elements shall be enclosed within tags, starting with '<' and ending with '>'. | ✅                 |
 | Special characters must be escaped using numeric values or symbols, e.g., '&amp;' for '&' when necessary. | ✅                 |
 
-## XML Document Conformance
+## XML document conformance
 
 An XML document is considered conformant if it successfully validates against its schema. This validation encompasses the following checks:
 
-### Element Validation
+### Element validation
 - Only permitted element tags are allowed (note that some tags may allow the embedding of other schemas).
 - Mandatory elements must be present.
 - Minimum and maximum cardinalities must be satisfied.
 - All elements must appear in the required order.
 
-### Attribute Validation
+### Attribute validation
 - Only permitted attributes are allowed (in any order).
 - Mandatory attributes must be present.
 
-### Data Type Validation
+### Data type validation
 - Values for enumerations must be one of the allowed values.
 - Data types must satisfy their specified format, e.g., date, time, boolean, integer, URI, etc.
 
-## Ensuring Integrity in SIRI XML schema 
+## Ensuring integrity in SIRI XML schema 
 
 XML schemas often include constraints to ensure the elements within a document maintain integrity. 4 critical aspects of integrity are:
 |Constraint / Integrity | Description |
