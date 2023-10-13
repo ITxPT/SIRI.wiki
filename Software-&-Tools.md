@@ -53,7 +53,7 @@ You can execute the script with `bash xmllint-check.sh`. If you're on a Windows 
 
 ### TravisCI
 
-The formatting with Xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/TuThoThai/SIRI/tree/master/.travis) subfolder.
+The formatting with Xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/ITxPT/SIRI/tree/master/.travis) subfolder.
 
 ## XML editors
 
