@@ -1,8 +1,8 @@
-# SIRI Schema Structure
+# SIRI schema structure
 
 The SIRI XML schema adopts a modularized approach, with each module aligning with a specific component or package defined in the SIRI specification. These schema files are structured within directories that reflect the components and packages within the SIRI design model.
 
-## Advantages of a Modular Schema
+## Advantages of a modular schema
 
 A modular schema design offers several advantages within the context of SIRI:
 
@@ -73,7 +73,7 @@ For each SIRI-XML release the top level directory contains:
         \schema\1.00\.travis\xmllint-check.sh
 ```
 
-## Referencing the SIRI Schema in the XML Documents
+## Referencing the SIRI schema in the XML documents
 
 An SIRI XML document contains data marked up with XML tags that conform to a given version of the SIRI schema.
 
@@ -97,11 +97,11 @@ The schema to use to validate the document is given by the **`xsi:schemaLocation
 </Siri>
 ```
 
-## Ensuring Compatibility in SIRI Schema Evolution
+## Ensuring compatibility in SIRI schema evolution
 
 When developing new versions of software, it's highly desirable to maintain **backward compatibility**, which means that the software should **still work with older data artifacts**, such as XML documents created under previous versions. SIRI schema evolution aims to support compatibility with previous versions.
 
-**Guidelines for Compatibility**
+**Guidelines for compatibility**
 
 In the context of XML schema, several considerations apply to ensuring compatibility.
 
@@ -131,6 +131,6 @@ In the context of XML schema, several considerations apply to ensuring compatibi
     * Making a mandatory element optional (unless this introduces ambiguity with succeeding elements).
     * Replacing a choice with an element whose substitution group covers all the choice elements.
 
-**Deprecated Changes**
+**Deprecated changes**
 
 Certain changes that break strict compatibility, such as correcting the spelling of an enumeration or dropping an element or attribute, can be done in a backward-compatible way by retaining the old element or value with a "deprecated" status. The deprecated value may be dropped after a while at an appropriate major release.
