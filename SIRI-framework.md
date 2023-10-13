@@ -1,4 +1,4 @@
-# SIRI Functional Services
+# SIRI functional fervices
 
 SIRI provides a number of functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
