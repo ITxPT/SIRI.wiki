@@ -34,7 +34,7 @@ constraints.
 |Status| **Description** |  0:1  | ➡️ ErrorDescription | Description of  Error |
 |Payload| **ExpectedLifeTime** |  **1:1**  | PositiveDurationType | How long I expect to live. Time interval |
 |Payload| **MyWay** |  0:1  | foo bar | Which way I did it. Default is ´*foo*´ |
-|Payload| **XxxDelivery** |  0:*  | +Structure | See SIRI Part 3 - Functional Service and [SIRI Framework](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework) |
+|Payload| **XxxDelivery** |  0:*  | +Structure | See SIRI Part 3 - Functional Service and [SIRI Framework](https://github.com/ITxPT/SIRI/wiki/SIRI-Framework) |
 
 ### Classification
 
@@ -66,7 +66,7 @@ For example:
 
 #### Example of information request on ordered/theoretical timetables
 
-Here is an XML example of [`ProductionTimetableRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
+Here is an XML example of [`ProductionTimetableRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -103,7 +103,7 @@ Here is an XML example of [`ProductionTimetableRequest`](https://github.com/TuTh
 
 #### Example of subscription to ordered/theoretical timetable information 
 
-Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
+Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
  <SubscriptionRequest>
@@ -139,12 +139,12 @@ Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://git
 |***`ProductionTimeTableDelivery`***|   | | +Structure| Provides the applicable races for a route |
 |----------------------------|-----------------------------|-|-----------|------------------------------------------------------|
 | Attribute |***Version***         | 1:1 | VersionString | Production Timetable service version number, integrating le profile version number |
-|LEADER      | [:: ](https://github.com/TuThoThai/SIRI/wiki/SIRI-Framework#structure-leader)| 1:1| xxDelivery |  |
+|LEADER      | [:: ](https://github.com/ITxPT/SIRI/wiki/SIRI-Framework#structure-leader)| 1:1| xxDelivery |  |
 | Payload  | ***DatedTimetableVersionFrame***|  0:* | +Structure |   |
 
 #### Example
 
-Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/TuThoThai/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_response.xml) with the architecture mentioned above
+Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_response.xml) with the architecture mentioned above
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -191,7 +191,7 @@ Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/TuT
 
 ## More information
 
-The structure examples mentioned above are applicable to the Production Timetable SIRI service, and they may vary depending on the specific service. You can also find additional structure examples [here](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
+The structure examples mentioned above are applicable to the Production Timetable SIRI service, and they may vary depending on the specific service. You can also find additional structure examples [here](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files).
 
 # SIRI Schema Overview 
 
@@ -199,7 +199,7 @@ The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a n
 
 ## Referencing the SIRI Schema in the XML Documents
 
-For an XML document to be SIRI-conformant, it must include a [reference](https://github.com/TuThoThai/SIRI/wiki/Structure-&-Compatibility#referencing-the-siri-schema-in-the-xml-documents) to the root schema file (usually siri.xsd).
+For an XML document to be SIRI-conformant, it must include a [reference](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility#referencing-the-siri-schema-in-the-xml-documents) to the root schema file (usually siri.xsd).
 
 # XML Document Validation with SIRI
 
@@ -212,7 +212,7 @@ To be validated successfully, an XML document shall be both:
 | [**Well-formed**](#Well-Formed-XML) | comprise a set of tags that are syntactically correct XML so that it can be parsed | ✅ |
 | **Valid** | conform to any constraints expressed in the document as to data type and integrity of reference | ✅ |
 
-Validation is typically performed using [automated tools](https://github.com/TuThoThai/SIRI/wiki/Software-&-tools).
+Validation is typically performed using [automated tools](https://github.com/ITxPT/SIRI/wiki/Software-&-tools).
 
 ## Well Formed XML
 
