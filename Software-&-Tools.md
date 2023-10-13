@@ -6,7 +6,7 @@
 |BODS|Validator of TransXChange and SIRI-VM| |https://github.com/department-for-transport-BODS/bods|
 
 
-# Mapping & Conversion 🛠️
+# Mapping & conversion 🛠️
 ## Conversion and connectors to SIRI software and between other formats
 
 | Tool Name | Description | Profile | URL |
@@ -67,5 +67,5 @@ These tools serve two main purposes:
 
 XML editors are especially valuable when working with large data models like NeTEx, which require careful modularization for flexibility and maximum reuse. To effectively manage such schemas, a set of documents often needs to be assembled and interpreted as a whole. We strongly recommend using an XML editor to browse or work with XML schemas.
 
-## Some XML Editors
+## Some XML editors
 Numerous XML editors are available, including commercial products like **XmlSpy** and **Oxygen**, as well as open-source options. You can find a comparison of XML editors at [Comparison_of_XML_editors](https://en.wikipedia.org/wiki/Comparison_of_XML_editors).
