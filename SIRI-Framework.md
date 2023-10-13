@@ -1,6 +1,6 @@
 # SIRI Functional Services
 
-SIRI provides a number of functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/tree/master/xsd/siri) schema.
+SIRI provides a number of functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
 | Service Name | Definition |
 |---|---|
@@ -23,10 +23,10 @@ SIRI functional services can be used to develop a wide range of public transport
 * Journey planning systems
 * Traffic management systems
 
-Examples of these services can be found [here](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
+Examples of these services can be found [here](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files).
 # SIRI XML model 
 
-The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/TuThoThai/SIRI/tree/master/xsd/siri) schema.
+The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
 The SIRI XML model includes elements for representing a wide range of public transport data, such as:
 
@@ -79,7 +79,7 @@ This message is a request for the current location of the vehicle with the ID 12
 
 This response contains the current location of the vehicle with the ID 12345. The vehicle is currently located at latitude 57.7 and longitude 12.1, and it is traveling at a speed of 50 km/h on a bearing of 0 degrees.
 
-This is just a simple example of a SIRI request/response message. The SIRI XML model can be used to exchange a wide variety of public transport data, including journey plans, real-time information, and service disruptions. See more information on the [SIRI XML schema](https://github.com/TuThoThai/SIRI/wiki/SIRI-XML-schema#siri-xml-document-structure) or see [examples of SIRI services use cases](https://github.com/TuThoThai/SIRI/wiki/Using-SIRI#how-to-use-example-files).
+This is just a simple example of a SIRI request/response message. The SIRI XML model can be used to exchange a wide variety of public transport data, including journey plans, real-time information, and service disruptions. See more information on the [SIRI XML schema](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-schema#siri-xml-document-structure) or see [examples of SIRI services use cases](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files).
 
 # Structure LEADER 
 
@@ -109,4 +109,4 @@ The Leader is (indirectly) defined in the SIRI specification by the following at
 |**Status**| ShortestPossibleCycle |  0:1  | PositiveDurationType  | Minimum interval at which updates can be sent |
 |    | DefaultLanguage |  0:1  | Xsd:language | Default language for text elements |
 
-The LEADER structure is used in both SIRI request/response and publish/subscribe communication patterns. In SIRI request/response, the LEADER message is used to return the [response](https://github.com/TuThoThai/SIRI/wiki/SIRI-XML-schema#response) to a SIRI service request. In SIRI publish/subscribe, the LEADER message is used to deliver updates to subscribers.
+The LEADER structure is used in both SIRI request/response and publish/subscribe communication patterns. In SIRI request/response, the LEADER message is used to return the [response](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-schema#response) to a SIRI service request. In SIRI publish/subscribe, the LEADER message is used to deliver updates to subscribers.
