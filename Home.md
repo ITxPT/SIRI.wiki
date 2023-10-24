@@ -10,7 +10,7 @@
 3. [Versioning](https://github.com/ITxPT/SIRI/wiki/Versioning)
     - Versioning
     - Releases notes
-4. [SIRI XML schema](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-Schemas)
+4. [SIRI XML schema](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-schema)
     - SIRI XML document structure
     - SIRI schema overview
     - SIRI XML document validation
