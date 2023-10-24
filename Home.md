@@ -12,7 +12,8 @@ SIRI (Service Interface for Real-Time Information), is a CEN and Technical Stand
 
 ## The developer's role
 
-As a developer, you work with and use data in SIRI format, which helps with the real-time flow of information of transport services. This contributes to the goals of interoperability and seamless travel, allowing for various passenger information and operational applications. This GitHub repository is created to help you understand and use SIRI effectively.
+As a developer, you play a vital role in the SIRI environment. You create, managed, and/or consume files that are using SIRI format within the public transport industry. In this way, you contribute to better interoperability and seamless travel for all, thanks to a high-quality real-time flow of information of a given public transport service. 
+This GitHub is designed to enable you to use and understand SIRI, but also to share your feedback and/or get involved in the changes.
 
 # Relationship with NeTEx
 
