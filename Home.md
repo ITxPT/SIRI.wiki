@@ -1,6 +1,8 @@
 # What is SIRI? ℹ️
 
-SIRI (Service Interface for Real-Time Information), is a CEN and Technical Standard that specifies a European interface standard for exchanging information about the current or projected performance of real-time public transport operations between different computer systems.
+Developed under the guidance of CEN (Comité Européen de Normalisation), SIRI (Service Interface for Real-Time Information) simplifies and harmonizes the exchange of real-time information across Europe. It is one of the data standards mandated by the European Commission under the ITS directive.
+
+SIRI provides a means to exchange information about the current or projected performance of real-time public transport operations between different computer systems. It can be used to collect and integrate date from many different stakeholders, and to reintegrate it as it evolves through successive versions.
 
 **SIRI in a Nutshell**
 
