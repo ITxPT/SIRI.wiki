@@ -1,3 +1,31 @@
+**This wiki covers the following topics:**
+1. [What is SIRI](https://github.com/ITxPT/SIRI/wiki/Home)
+    - Overview
+    - Relationship with NeTEx
+    - Upcoming work
+2. [SIRI framework](https://github.com/ITxPT/SIRI/wiki/SIRI-framework)
+    - SIRI functional services
+    - SIRI XML model
+    - Structure LEADER
+3. [Versioning](https://github.com/ITxPT/SIRI/wiki/Versioning)
+    - Versioning
+    - Releases notes
+4. [SIRI XML schema](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-Schemas)
+    - SIRI XML document structure
+    - SIRI schema overview
+    - SIRI XML document validation
+5. [Structure & Compatibility](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility)
+    - SIRI schema structure
+    - Ensuring compatibility in SIRI schema evolution
+6. [Using SIRI](https://github.com/ITxPT/SIRI/wiki/Using-SIRI)
+    - How to use example files
+    - Published profiles
+7. [Software & tools](https://github.com/ITxPT/SIRI/wiki/Software-&-Tools)
+    - Data production tools 
+    - Mapping & Conversion tools
+    - XML editors
+8. [References](https://github.com/ITxPT/SIRI/wiki/References)
+
 # What is SIRI? ℹ️
 
 Developed under the guidance of CEN (Comité Européen de Normalisation), SIRI (Service Interface for Real-Time Information) simplifies and harmonizes the exchange of real-time information across Europe. It is one of the data standards mandated by the European Commission under the ITS directive.
