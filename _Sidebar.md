@@ -1,0 +1,8 @@
+1. [What is SIRI](https://github.com/ITxPT/SIRI/wiki/Home)
+2. [SIRI framework](https://github.com/ITxPT/SIRI/wiki/SIRI-framework)
+3. [Versioning](https://github.com/ITxPT/SIRI/wiki/Versioning)
+4. [SIRI XML schema](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-schema)
+5. [Structure & Compatibility](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility)
+6. [Using SIRI](https://github.com/ITxPT/SIRI/wiki/Using-SIRI)
+7. [Software & tools](https://github.com/ITxPT/SIRI/wiki/Software-&-Tools)
+8. [References](https://github.com/ITxPT/SIRI/wiki/References)
