@@ -1,3 +1,13 @@
+# SIRI formats 
+
+SIRI is a protocol for data exchange between two IT systems for real-time information. Data can be exchanged via: 
+
+- XML files (over TCP/IP or via SOAP/WSDL) 
+
+- REST/JSON (over HTTP) using SIRI-Lite interface 
+
+Note: SIRI-Lite is a subset of SIRI focusing on the most frequently requested information for open data feeds. 
+
 # How to use example files
 
 **Request/Response & Subscribe/Publish Protocol** *(The different types of flow are described [here](https://github.com/ITxPT/SIRI/wiki/SIRI-XML-schema#different-types-of-flow))*
@@ -12,7 +22,7 @@
 
 |Name| Description| link to example file|
 |----|------------|---------------------|
-| siri_exa_framework |                       | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exa_framework)         |
+| siri_exa_framework | Establish the basis for data exchange in SIRI with request/response and subscribe/publish protocols     | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exa_framework)         |
 |siri_exm_CM       | Provide information about the expected arrival of a feeder vehicle to the operator of a connecting distributor service | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_CM )         |
 |siri_exm_CT       | Provide information about the scheduled arrivals of a feeder vehicle to the operator of a connecting distributor service.                     | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_CT)      |
 |siri_exm_ET       | Provision of information on the actual progress of Vehicle Journeys operating a specific service Lines, detailing expected arrival and departure times at specific stops on a planned route.          | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_ET)         |
@@ -23,8 +33,8 @@
 |siri_exm_ST       | Provide a stop-centric view of timetabled vehicle arrivals and departures at a designated stop.                      |[link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_ST)          |
 |siri_exm_SX       | Exchange incident and road performance data.               | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_SX)         |
 |siri_exm_VM       | Provision of information on the current location and status of a set of vehicles. | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_VM)        |
-|siri_exu_capability |                       | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_VM)         |
-|siri_exu_discovery  |                       |  [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exm_VM)        |
+|siri_exu_capability |Verification of the SIRI services supported by the feed. | [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exu_capability)         |
+|siri_exu_discovery  |Description of the mobility network and services covered by the given SIRI feed|  [link](https://github.com/ITxPT/SIRI/tree/master/examples/siri_exu_discovery)        |
 
 
 
@@ -37,8 +47,8 @@
 |--------------|--------------|-----------------------------------|---------------|
 |Nordic (Norway, Sweden, Finland, Denmark)| Specified and in use | ✅| [Nordic SIRI profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/637370420/Nordic+SIRI+Profile)|
 |UK (GB)| Specified and in use |✅| |
-| France | In use in numerous cities and regions |✅| |
-|Netherlands| Specified but not yet in operation|✅| |
+| France (FR) | In use in numerous cities and regions |✅| |
+|Netherlands (NL)| Specified but not yet in operation|✅| |
 
 ## Data categories 
 
@@ -60,7 +70,7 @@
 
 ## Dynamic travel and traffic data - Level of service 1 (LOS 1)
 
-| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+| Data Categories   | FR | NL | Nordic (SE, NO, DK, FI)| GB |
 |-------------------|----|----|--------------------------|----|
 |[LOS 1-1](#los-1-1)|✅ |✅  |        ✅               | ✅ |    
 |[LOS 1-2](#los-1-2)|✅ |✅  |        ✅               | ✅ | 
@@ -68,7 +78,7 @@
 
 ## Dynamic travel and traffic data - Level of service 2 (LOS 2)
 
-| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+| Data Categories   | FR | NL |  Nordic (SE, NO, DK, FI)| GB |
 |-------------------|----|----|--------------------------|----|
 |[LOS 2-1](#los-2-1)|✅ |✅  |        ✅               | ✅ |    
 |[LOS 2-2](#los-2-2)|   |   |        ✅                 |     | 
@@ -79,5 +89,5 @@
 
 ## Dynamic travel and traffic data - Level of service 3 (LOS 3)
 
-| Data Categories   | FR | NL | Nordic (SE, NOR, DK, FIN)| GB |
+| Data Categories   | FR | NL |  Nordic (SE, NO, DK, FI)| GB |
 |-------------------|----|----|--------------------------|----|
