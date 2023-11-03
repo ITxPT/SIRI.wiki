@@ -1,6 +1,7 @@
-# SIRI functional fervices
+# SIRI functional services
+## List of functional services
 
-SIRI provides a number of functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
+SIRI provides several functional services that can be used to exchange public transport information. These services are defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
 | Service Name | Definition |
 |---|---|
@@ -13,6 +14,8 @@ SIRI provides a number of functional services that can be used to exchange publi
 | Connection Monitoring (SIRI-CM) | Allows clients to request and receive real-time information about the arrival and departure of vehicles at a specific stop that are part of a journey that involves multiple public transport services. |
 | General Message (SIRI-GM) | Allows clients to exchange general messages about public transport services. |
 
+Examples of these services can be found [here](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files). 
+
 **Benefits of using SIRI functional services**
 
 SIRI functional services can be used to develop a wide range of public transport applications. For example, SIRI can be used to develop:
@@ -23,8 +26,41 @@ SIRI functional services can be used to develop a wide range of public transport
 * Journey planning systems
 * Traffic management systems
 
-Examples of these services can be found [here](https://github.com/ITxPT/SIRI/wiki/Using-SIRI#how-to-use-example-files).
-# SIRI XML model 
+## SIRI functional services and common use-cases of real-time information exchange 
+
+The table below details which SIRI functional services to use in response to the most common use-cases of real-time information exchange. The list of use-cases is not exhaustive. 
+
+Identified use-cases are: 
+
+Code | Use-case name | Description
+-- | -- | --
+UC1 | Inter systems | Information exchange between different systems (e.g., Passenger Information Display, Routing, Planning, etc.)
+UC2 | Light terminal | Real-time information on timetables at a specific stop to be displayed on a light terminal (e.g., cell phone)
+UC3 | Trip planning | Real-time information to adjust trip planning offers for travelers
+UC4 | In-vehicle display | Real-time information displayed within a vehicle
+UC5 | Disruption management | Real-time detailed description of a disruption in the transport service
+UC6 | Accessibility information | Information on availability of equipment for travelers with specific needs (e.g., visually impaired, travel with luggage)
+UC7 | Aggregator | Aggregation of real-time information from several mobility providers
+
+The below table details the conditionality of SIRI functional services based on the above-described use-cases. 
+
+The convention is: 
+
+- M: mandatory 
+
+- R: recommended 
+
+Service Name | UC1 | UC2 | UC3 | UC4 | UC5 | UC6 | UC7
+-- | -- | -- | -- | -- | -- | -- | --
+Estimated Timetable | M |   | M |   |   |   | M
+Discovery Line |   |   |   |   | R |   |  
+Stop Monitoring |   | M |   | R |   |   | R
+Discovery Stop |   |   |   |   |   |   | R
+Vehicle Monitoring |   |   |   | M |   |   | R
+Connection Monitoring |   |   |   | R |   |   |  
+General Message | R | R | R | M | R | R | M
+Situation Exchange |   |   | M | R | M | M | R
+Facility Monitoring |   |   | R |   |   | M |  
 
 The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
@@ -38,7 +74,7 @@ The SIRI XML model includes elements for representing a wide range of public tra
 - Schedules
 - Real-time information
 
-Here is an example of a simple SIRI XML message:
+Below is an example of a simple SIRI XML message:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
