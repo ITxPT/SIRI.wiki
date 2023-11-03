@@ -2,7 +2,7 @@
 
 A **SIRI XML document** is a computer file containing XML data that adheres to the **SIRI schema**. It must have a root **`Siri`**  element that indicates the schema and version to which the document conforms. The document can then be validated against the schema to ensure correctness, meaning it is well-formed XML that conforms to the SIRI schema and satisfies key referential integrity constraints specified by the SIRI XML Schema
 
-Here is an example
+Below is an example
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -66,7 +66,7 @@ For example:
 
 #### Example of information request on ordered/theoretical timetables
 
-Here is an XML example of [`ProductionTimetableRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
+Below is an XML example of [`ProductionTimetableRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_request.xml) element with the architecture mentioned above
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -103,7 +103,7 @@ Here is an XML example of [`ProductionTimetableRequest`](https://github.com/ITxP
 
 #### Example of subscription to ordered/theoretical timetable information 
 
-Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
+Below is a XML example of [`ProductionTimetableSubscriptionRequest`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_subscriptionRequest.xml) with the architecture mentioned above
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
  <SubscriptionRequest>
@@ -144,7 +144,7 @@ Here is an XML example of [`ProductionTimetableSubscriptionRequest`](https://git
 
 #### Example
 
-Here is an XML example of [`ProductionTimetableDelivery`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_response.xml) with the architecture mentioned above
+Below is an XML example of [`ProductionTimetableDelivery`](https://github.com/ITxPT/SIRI/blob/master/examples/siri_exm_PT/ext_productionTimetable_response.xml) with the architecture mentioned above.
 
 ```xml
 <Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0" xsi:schemaLocation="http://www.siri.org.uk/siri ../../xsd/siri.xsd">
@@ -195,7 +195,7 @@ The structure examples mentioned above are applicable to the Production Timetabl
 
 # SIRI schema overview 
 
-The SIRI XML schema is encoded as a W3C .xsd schema, and is modularized into a number of reusable sub schemas and type packages.  The schema and has been validated against mainstream validators and there are working applications using common tools.
+The SIRI XML schema is encoded as a W3C .xsd schema. It is modularized into a number of several reusable sub schemas and type packages.  The schema is and has been, validated against mainstream validators and there are working applications using common tools.
 
 ## Referencing the SIRI Schema in the XML Documents
 
@@ -247,7 +247,7 @@ An XML document is considered conformant if it successfully validates against it
 XML schemas often include constraints to ensure the elements within a document maintain integrity. 4 critical aspects of integrity are:
 |Constraint / Integrity | Description |
 |----|-----|
-|Domain constraints |SIRI defines a number of domain constraints for its XML elements and attributes. For example, the **`VehicleRef`** element must contain a reference to a valid vehicle, and the **`ArrivalExpectedTime`** element must contain a valid time value.|
-|Entity integrity |SIRI defines a number of entity integrity constraints for its XML entities. For example, the **`Vehicle`** entity must have a unique identifier.|-----|
-|Referential integrity | SIRI defines a number of referential integrity constraints for its XML entities. For example, the **`VehicleJourneyRef`** element must contain a reference to a valid vehicle journey.|
-|Key constraints |SIRI defines a number of key constraints for its XML elements and attributes. For example, the **`StopPointRef`** element must have a unique identifier within a given route.|
+|Domain constraints |SIRI defines several domain constraints for its XML elements and attributes. For example, the **`VehicleRef`** element must contain a reference to a valid vehicle, and the **`ArrivalExpectedTime`** element must contain a valid time value.|
+|Entity integrity |SIRI defines several entity integrity constraints for its XML entities. For example, the **`Vehicle`** entity must have a unique identifier.|-----|
+|Referential integrity | SIRI defines several referential integrity constraints for its XML entities. For example, the **`VehicleJourneyRef`** element must contain a reference to a valid vehicle journey.|
+|Key constraints |SIRI defines several key constraints for its XML elements and attributes. For example, the **`StopPointRef`** element must have a unique identifier within a given route.|
