@@ -32,7 +32,7 @@ Developed under the guidance of CEN (Comité Européen de Normalisation), SIRI (
 
 SIRI provides a means to exchange information about the current or projected performance of real-time public transport operations between different computer systems. It can be used to collect and integrate date from many different stakeholders, and to reintegrate it as it evolves through successive versions.
 
-**SIRI in a Nutshell**
+**SIRI in a nutshell**
 
 🌐 Data exchange: SIRI enables the seamless exchange of real-time transport information between pairs of server computers, promoting efficient communication and data sharing.
 
