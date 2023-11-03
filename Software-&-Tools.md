@@ -12,12 +12,14 @@
 | Tool Name | Description | Profile | URL |
 |-----------|-------------|---------|-----|
 | Anshar | Java based tool to connect, validate and redistribute SIRI. (Act as a national aggreagation hub for all SIRI feeds in Norway) | Norwegian | https://github.com/entur/anshar |
-| OneBusAway SIRI | libraries and tools for working with real-time public transit data in the SIRI format |  |https://github.com/OneBusAway/onebusaway-siri  |
+| OneBusAway SIRI | Libraries and tools for working with real-time public transit data in the SIRI format |  |https://github.com/OneBusAway/onebusaway-siri  |
 | Irys| A set of tools to connect and redistribute SIRI |  | https://github.com/afimb/irys  |
 
 ## Canonical mapping
 
-In the framework of the CEN work for the extension, a canonical mapping was made between NeTEx Part 5 /SIRI and GBFS. It is available [here](https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf).
+Developed through collaboration between the EU-funded DATA4PT project and MobilityData experts, it is the canonical mapping between GBFS v2.2 and NeTEx/SIRI Part 5 (New modes extensions). 
+
+It is mostly designed for any developers looking to integrate any new modes in a mobility offer that already has conventional modes described using NeTEx./SIRI. It is available [here](https://data4pt.org/w/images/5/5b/Canonical_mapping_-_NeTEx_and_SIRI_new_modes_with_GBFS.pdf).
 
 ## Formatting of code
 ### Xmllint
@@ -42,7 +44,7 @@ done
 
 echo "Finished formatting"
 ```
-You can execute the script with `bash xmllint-check.sh`. If you're on a Windows machine, you can use it via Cygwin (see [installation instructions](https://cygwin.com/install.html)).
+You can execute the script with `bash xmllint-check.sh`. If you are on a Windows machine, you can use it via Cygwin (see [installation instructions](https://cygwin.com/install.html)).
 
 #### Resources
 
@@ -53,7 +55,7 @@ You can execute the script with `bash xmllint-check.sh`. If you're on a Windows 
 
 ### TravisCI
 
-The formatting with Xmllint as shown above doesn't need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/ITxPT/SIRI/tree/master/.travis) subfolder.
+The formatting with Xmllint as shown above does not need to be done by the contributors. Changes to the SIRI-CEN repo are automatically corrected (or reformatted respectively) by TravisCI. If contributors still want to utilize Xmllint or want to check/validate the changes themselves, they can use the `xmllint-check` script provided in the [/.travis](https://github.com/ITxPT/SIRI/tree/master/.travis) subfolder.
 
 ## XML editors
 
