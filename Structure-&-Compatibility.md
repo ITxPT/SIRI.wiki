@@ -1,6 +1,6 @@
 # SIRI schema structure
 
-The SIRI XML schema adopts a modularized approach, with each module aligning with a specific component or package defined in the SIRI specification. These schema files are structured within directories that reflect the components and packages within the SIRI design model.
+The SIRI XML schema adopts a modularized approach, with each module aligning with a specific component or package defined in the SIRI specification. These schema files are structured in directories that reflect the components and packages in the SIRI design model.
 
 ## Advantages of a modular schema
 
@@ -77,7 +77,7 @@ For each SIRI-XML release the top level directory contains:
 
 An SIRI XML document contains data marked up with XML tags that conform to a given version of the SIRI schema.
 
-The schema to use to validate the document is given by the **`xsi:schemaLocation`** attribute in the document header. For example, **`siri.xsd`** in the following excerpt.
+The schema to use to validate the document is given by the **`xsi:schemaLocation`** attribute in the document header. For example, **`siri.xsd`** in the following.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -99,7 +99,7 @@ The schema to use to validate the document is given by the **`xsi:schemaLocation
 
 ## Ensuring compatibility in SIRI schema evolution
 
-When developing new versions of software, it's highly desirable to maintain **backward compatibility**, which means that the software should **still work with older data artifacts**, such as XML documents created under previous versions. SIRI schema evolution aims to support compatibility with previous versions.
+When developing new versions of software, it is highly desirable to maintain **backward compatibility**, which means that the software should **still work with older data artifacts**, such as XML documents created under previous versions. SIRI schema evolution aims to support compatibility with previous versions.
 
 **Guidelines for compatibility**
 
