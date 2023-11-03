@@ -61,7 +61,7 @@ Connection Monitoring |   |   |   | R |   |   |  
 General Message | R | R | R | M | R | R | M
 Situation Exchange |   |   | M | R | M | M | R
 Facility Monitoring |   |   | R |   |   | M |  
-
+---
 The SIRI XML model is a set of XML elements and attributes that are used to exchange public transport information. The SIRI XML model is defined in the [SIRI XSD](https://github.com/ITxPT/SIRI/tree/master/xsd/siri) schema.
 
 The SIRI XML model includes elements for representing a wide range of public transport data, such as:
