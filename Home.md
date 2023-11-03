@@ -14,7 +14,7 @@
     - SIRI XML document structure
     - SIRI schema overview
     - SIRI XML document validation
-5. [Structure & Compatibility](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility)
+5. [Structure & compatibility](https://github.com/ITxPT/SIRI/wiki/Structure-&-Compatibility)
     - SIRI schema structure
     - Ensuring compatibility in SIRI schema evolution
 6. [Using SIRI](https://github.com/ITxPT/SIRI/wiki/Using-SIRI)
