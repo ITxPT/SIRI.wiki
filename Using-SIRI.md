@@ -18,7 +18,7 @@ IDFM (Ile de France Mobilité - Authority from Paris Area) has implemented a RES
 
 **Additional Resources**
 
-For further insights into using JSON in SIRI, refer to SIRI Part 2 and the report "Proposition-Profil-SIRI-Lite-initial-v1-2.pdf" available at http://www.normes-donnees-tc.org/wp-content/uploads/2017/01/Proposition-Profil-SIRI-Lite-initial-v1-2.pdf.
+For further insights into using JSON in SIRI, refer to SIRI Part 2 and the [Proposition-Profil-SIRI-Lite-initial-v1-2.pdf](http://www.normes-donnees-tc.org/wp-content/uploads/2017/01/Proposition-Profil-SIRI-Lite-initial-v1-2.pdf.) report.
 
 # How to use example files
 
