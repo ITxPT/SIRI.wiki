@@ -18,6 +18,7 @@
     - SIRI schema structure
     - Ensuring compatibility in SIRI schema evolution
 6. [Using SIRI](https://github.com/ITxPT/SIRI/wiki/Using-SIRI)
+    - SIRI formats
     - How to use example files
     - Published profiles
 7. [Software & tools](https://github.com/ITxPT/SIRI/wiki/Software-&-Tools)
