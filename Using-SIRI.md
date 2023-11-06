@@ -6,7 +6,19 @@ SIRI is a protocol for data exchange between two IT systems for real-time inform
 
 - REST/JSON (over HTTP) using SIRI-Lite interface 
 
-Note: SIRI-Lite is a subset of SIRI focusing on the most frequently requested information for open data feeds. 
+*Note: SIRI-Lite is a subset of SIRI focusing on the most frequently requested information for open data feeds.*
+
+**JSON as an Alternative to XML in SIRI**
+
+While XML remains the primary data format for SIRI, JSON is also used as a lightweight alternative. However, it's important to note that JSON is not a direct replacement for XML. JSON's simplicity and efficiency make it suitable for small data exchanges, but for large datasets, XML's ability to parse data line by line within a time window offers a performance advantage.
+
+**IDFM's REST/JSON Implementation**
+
+IDFM (Ile de France Mobilité - Authority from Paris Area) has implemented a REST/JSON access point by directly converting the original XML data to JSON. This approach provides a convenient and lightweight alternative for accessing SIRI data.
+
+**Additional Resources**
+
+For further insights into using JSON in SIRI, refer to SIRI Part 2 and the report "Proposition-Profil-SIRI-Lite-initial-v1-2.pdf" available at http://www.normes-donnees-tc.org/wp-content/uploads/2017/01/Proposition-Profil-SIRI-Lite-initial-v1-2.pdf.
 
 # How to use example files
 
